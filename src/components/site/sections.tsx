@@ -6,6 +6,7 @@
 import type { ReactNode } from "react";
 
 import { site } from "@/config/site";
+import { guideCopy } from "@/lib/guide-copy";
 import { useI18n } from "@/lib/i18n";
 import { BrandWordmark, DonateButton, FollowLink, HeartIcon, InstagramIcon, Reveal, socialIcons } from "./ui";
 
@@ -669,7 +670,9 @@ export function FinaleSection() {
 /* ------------------------------------------------------------------ */
 
 export function FooterSection() {
-  const { dict } = useI18n();
+  const { dict, lang } = useI18n();
+  const prefix = lang === "en" ? "" : `/${lang}`;
+  const g = guideCopy[lang];
   return (
     <footer className="border-t border-line bg-paper">
       <div className="mx-auto grid w-full max-w-6xl gap-10 px-[1.25rem] py-16 md:grid-cols-2 md:px-10">
@@ -687,6 +690,17 @@ export function FooterSection() {
             ))}
             <a className="site-nav__link" href={site.donate.link}>
               {dict.nav.donate}
+            </a>
+          </nav>
+          <nav aria-label="Sidi Bou Said" className="flex flex-wrap gap-x-8 gap-y-2">
+            <a className="site-nav__link" href={`${prefix}/events`}>
+              {g.toEvents}
+            </a>
+            <a className="site-nav__link" href={`${prefix}/guide`}>
+              {g.toGuide}
+            </a>
+            <a className="site-nav__link" href="/kompas">
+              COMPAZ
             </a>
           </nav>
           <div className="text-right text-xs leading-relaxed text-ink-soft">

@@ -32,6 +32,29 @@ export const Route = createFileRoute("/sitemap.xml")({
           home("/fr"),
           home("/de"),
           home("/ar"),
+          ...(["events", "guide"] as const).flatMap((page) => {
+            const paths: [string, string][] = [
+              ["en", `/${page}`],
+              ["fr", `/fr/${page}`],
+              ["de", `/de/${page}`],
+              ["ar", `/ar/${page}`],
+              ["x-default", `/${page}`],
+            ];
+            const alt = paths
+              .map(([l, p]) => `    <xhtml:link rel="alternate" hreflang="${l}" href="${origin}${p}"/>`)
+              .join("\n");
+            return paths.slice(0, 4).map(([, p]) =>
+              [
+                "  <url>",
+                `    <loc>${origin}${p}</loc>`,
+                `    <lastmod>${today}</lastmod>`,
+                `    <changefreq>${page === "events" ? "daily" : "weekly"}</changefreq>`,
+                "    <priority>0.9</priority>",
+                alt,
+                "  </url>",
+              ].join("\n"),
+            );
+          }),
           `  <url><loc>${origin}/kompas</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>`,
           `  <url><loc>${origin}/kompas/whats-next</loc><changefreq>daily</changefreq><priority>0.7</priority></url>`,
           "</urlset>",

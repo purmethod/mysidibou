@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Ben Rahim",
+    "type": "specialty café",
+    "category": "eat",
+    "reason": "Tunisia’s first specialty coffee shop. Ibrik coffee, a pour-over bar and Arab sweets, on a terrace with olive trees.",
+    "address": "N1 Rue de la République, Av. 14 Janvier, at the roundabout next to the Al Ghofran mosque, Sidi Bou Saïd",
+    "hours": "Daily 7:00–21:00 (summer hours)",
+    "url": "https://maps.app.goo.gl/NErXUAPtg5kxn8ZUA",
+    "website": "https://www.benrahim.tn/",
+    "lat": 36.8698678,
+    "lon": 10.3441173,
+    "approvedByPaul": true,
+    "visitedOn": "2026-10-29",
+    "by": "MYSIDIBOU",
+    "city": "Sidi Bou Saïd",
+    "country": "Tunisia"
+  },
+  {
+    "name": "Capucin (or Paul’s Capuçon)",
+    "type": "famous old local café",
+    "category": "eat",
+    "reason": "A typical old local café at the roundabout in Sidi Bou Said. Ask for a capucin.",
+    "address": "At the roundabout, Avenue Habib Bourguiba, Sidi Bou Saïd",
+    "url": "https://maps.app.goo.gl/W3PVchPbb67jE3SW8",
+    "lat": 36.8699532,
+    "lon": 10.343749,
+    "approvedByPaul": true,
+    "visitedOn": "2026-11-02",
+    "by": "MYSIDIBOU",
+    "city": "Sidi Bou Saïd",
+    "country": "Tunisia"
+  },
+  {
+    "name": "Magasin Khalda",
+    "type": "perfume oils",
+    "category": "explore",
+    "reason": "Super, super great prices. Super fair. A super honest guy.",
+    "reasonOriginal": "Super, super tolle Preise, super fair, super ehrlicher Typ.",
+    "reasonOriginalLanguage": "de",
+    "address": "26 Rue des Tamis, Souk El Attarine, Medina of Tunis",
+    "city": "Tunis",
+    "country": "Tunisia",
+    "url": "https://www.google.com/maps/dir/?api=1&destination=36.7981199%2C10.1721045",
+    "lat": 36.7981199,
+    "lon": 10.1721045,
+    "approvedByPaul": true,
+    "visitedOn": "2026-11-07",
+    "by": "Paul",
+    "sources": [
+      "https://tunisie.co/article/3281/artisanat-et-deco/shopping/khalda-032022",
+      "https://www.goafricaonline.com/tn/744136-magasin-khalda"
+    ]
+  },
+  {
+    "name": "Mon coin nature",
+    "type": "natural & organic shop",
+    "category": "essentials",
+    "reason": "Natural and organic products: aromatherapy, food supplements, honey and hive products, local produce.",
+    "address": "6 rue du Maroc, La Marsa Corniche",
+    "hours": "Tue–Fri 9:00–19:00, Sat–Sun 9:00–14:00, closed Monday",
+    "url": "https://www.google.com/maps/search/?api=1&query=Mon%20coin%20nature%2C%206%20rue%20du%20Maroc%2C%20La%20Marsa",
+    "lat": 36.881352,
+    "lon": 10.3370718,
+    "approvedByPaul": true,
+    "visitedOn": "2026-11-10",
+    "by": "MYSIDIBOU",
+    "city": "La Marsa"
+  }
+]
