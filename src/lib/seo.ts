@@ -6,7 +6,7 @@
  */
 import type { Lang } from "./i18n";
 
-export const SITE_URL = "https://mysidibou.com";
+export const SITE_URL = "https://www.mysidibou.com";
 
 export const langPath: Record<Lang, string> = { en: "/", fr: "/fr", de: "/de", ar: "/ar" };
 
