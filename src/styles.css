@@ -2014,6 +2014,8 @@ html[dir="rtl"] .hero-mission__roles { direction: rtl; }
   background: var(--color-paper);
 }
 .story-intro__copy { max-width: 46rem; }
+.story-intro__kicker, .story-intro__title { display: block; }
+#story-intro-title { margin: 0; font-weight: inherit; }
 .story-intro__kicker {
   color: var(--color-cobalt);
   font-size: 0.6875rem;

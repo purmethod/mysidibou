@@ -60,9 +60,11 @@ export function IntroSection() {
   return (
     <section className="story-intro" aria-labelledby="story-intro-title">
       <div className="story-intro__copy">
-        <p className="story-intro__kicker">{dict.journey[0].kicker}</p>
-        <h1 className="story-intro__title" id="story-intro-title" lang="en" dir="ltr">
-          The World’s Most Beautiful Village.
+        <h1 id="story-intro-title">
+          <span className="story-intro__kicker">{dict.journey[0].kicker}</span>
+          <span className="story-intro__title" lang="en" dir="ltr">
+            The World’s Most Beautiful Village.
+          </span>
         </h1>
         <p className="story-intro__line">{copy.intro.line}</p>
       </div>

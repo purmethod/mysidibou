@@ -929,12 +929,13 @@ interface I18nValue {
 
 const I18nContext = createContext<I18nValue | null>(null);
 
-export function I18nProvider({ children }: { children: ReactNode }) {
-  // Deterministic "en" for SSR and the first client render (hydration-safe);
-  // the stored preference applies right after mount.
-  const [lang, setLangState] = useState<Lang>("en");
+export function I18nProvider({ children, urlLang }: { children: ReactNode; urlLang?: Lang | null }) {
+  // The address decides the language (/fr, /de, /ar) so search engines see each
+  // version. On "/" a stored preference applies right after mount.
+  const [lang, setLangState] = useState<Lang>(urlLang ?? "en");
 
   useEffect(() => {
+    if (urlLang) return;
     try {
       const stored = window.localStorage.getItem(STORAGE_KEY);
       if (isLang(stored) && stored !== "en") {
@@ -943,7 +944,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
     } catch {
       // storage unavailable — default language applies
     }
-  }, []);
+  }, [urlLang]);
 
   useEffect(() => {
     const dir = lang === "ar" ? "rtl" : "ltr";
@@ -958,6 +959,18 @@ export function I18nProvider({ children }: { children: ReactNode }) {
 
   const setLang = useCallback((next: Lang) => {
     setLangState(next);
+    // Keep the address in step with the language on the homepage.
+    try {
+      const path = window.location.pathname.replace(/\/$/, "") || "/";
+      if (path === "/" || path === "/fr" || path === "/de" || path === "/ar") {
+        const target = next === "en" ? "/" : `/${next}`;
+        if (target !== path) {
+          window.history.replaceState(window.history.state, "", target + window.location.hash);
+        }
+      }
+    } catch {
+      // history unavailable — language still switches
+    }
   }, []);
 
   const value = useMemo<I18nValue>(

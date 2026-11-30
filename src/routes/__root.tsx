@@ -5,12 +5,14 @@ import {
   createRootRouteWithContext,
   HeadContent,
   Scripts,
+  useRouterState,
 } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { I18nProvider } from "../lib/i18n";
 import { site } from "../config/site";
+import { langFromPath, SITE_URL } from "../lib/seo";
 
 // Self-hosted brand fonts (no external font requests at runtime).
 import "@fontsource-variable/outfit";
@@ -24,9 +26,9 @@ import "@fontsource/cormorant-garamond/600-italic.css";
 // repo and read at BUILD time.
 import appMetaJson from "../app-meta.json";
 
-const DEFAULT_TITLE = "mysidibou | protect sidi bou said";
+const DEFAULT_TITLE = "mysidibou | Sidi Bou Said, UNESCO World Heritage village in Tunisia";
 const DEFAULT_DESCRIPTION =
-  "Turning Sidi Bou Said into the cleanest village in the world. Students, locals and architects protecting a UNESCO World Heritage village for the next 500 years.";
+  "Sidi Bou Said, the blue and white village above Tunis, UNESCO World Heritage since 2026. Its story from 1231 to today, and how students and architects protect it.";
 
 type AppMeta = {
   og_title?: string | null;
@@ -56,9 +58,6 @@ function buildHead(meta: AppMeta) {
       { property: "og:description", content: description },
       { property: "og:type", content: "website" },
       { property: "og:site_name", content: "mysidibou" },
-      { property: "og:locale", content: "en_US" },
-      { property: "og:locale:alternate", content: "fr_FR" },
-      { property: "og:locale:alternate", content: "ar_AR" },
       { name: "twitter:card", content: ogImage ? "summary_large_image" : "summary" },
       ...(ogImage
         ? [
@@ -81,11 +80,39 @@ function buildHead(meta: AppMeta) {
 
 const structuredData = {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  name: "mysidibou",
-  description: DEFAULT_DESCRIPTION,
-  areaServed: "Sidi Bou Said, Tunisia",
-  sameAs: [site.social.instagram].filter(Boolean),
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${SITE_URL}/#org`,
+      name: "mysidibou",
+      alternateName: ["MYSIDIBOU", "My Sidi Bou", "mysidibou.com"],
+      url: SITE_URL,
+      description: DEFAULT_DESCRIPTION,
+      areaServed: { "@id": `${SITE_URL}/#place` },
+      sameAs: [site.social.instagram, site.social.tiktok, site.social.youtube].filter(Boolean),
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_URL}/#website`,
+      name: "mysidibou",
+      alternateName: ["MYSIDIBOU", "My Sidi Bou", "Sidi Bou Said"],
+      url: SITE_URL,
+      inLanguage: ["en", "fr", "de", "ar"],
+      publisher: { "@id": `${SITE_URL}/#org` },
+      about: { "@id": `${SITE_URL}/#place` },
+    },
+    {
+      "@type": ["TouristDestination", "LandmarksOrHistoricalBuildings"],
+      "@id": `${SITE_URL}/#place`,
+      name: "Sidi Bou Said",
+      alternateName: ["Sidi Bou Saïd", "Sidi Bousaid", "سيدي بوسعيد"],
+      description:
+        "Blue and white village on the cliffs above the Gulf of Tunis, inscribed on the UNESCO World Heritage List on 25 July 2026.",
+      geo: { "@type": "GeoCoordinates", latitude: 36.8706, longitude: 10.3417 },
+      address: { "@type": "PostalAddress", addressLocality: "Sidi Bou Said", addressCountry: "TN" },
+      sameAs: ["https://en.wikipedia.org/wiki/Sidi_Bou_Said"],
+    },
+  ],
 };
 
 function NotFoundComponent() {
@@ -127,8 +154,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 });
 
 function RootShell({ children }: { children: ReactNode }) {
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
+  const lang = langFromPath(pathname) ?? "en";
   return (
-    <html lang="en" dir="ltr" style={{ colorScheme: "light" }}>
+    <html lang={lang} dir={lang === "ar" ? "rtl" : "ltr"} style={{ colorScheme: "light" }}>
       <head>
         <HeadContent />
       </head>
@@ -146,10 +175,11 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathname = useRouterState({ select: (state) => state.location.pathname });
 
   return (
     <QueryClientProvider client={queryClient}>
-      <I18nProvider>
+      <I18nProvider urlLang={langFromPath(pathname)}>
         <Outlet />
       </I18nProvider>
     </QueryClientProvider>
