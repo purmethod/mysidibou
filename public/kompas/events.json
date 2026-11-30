@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T04:31:00.835189+01:00",
+  "updatedAt": "2026-11-30T04:58:48.091227+01:00",
   "timezone": "Africa/Tunis",
   "horizonMonths": 12,
   "refreshSchedule": {
@@ -27,7 +27,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -39,14 +39,14 @@
       "status": "partial",
       "coverage": "Dated events at Sociale, through its public venue calendar",
       "pagesChecked": 8,
-      "eventsFound": 0,
+      "eventsFound": 1,
       "errors": [
         {
           "url": "https://tunis.events/venues/L8JBr8/sociale-sidi-bou-said",
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -60,7 +60,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -69,17 +69,12 @@
       "name": "Teskerti · tickets & screenings",
       "url": "https://teskerti.tn/",
       "kind": "calendar",
-      "status": "partial",
+      "status": "ok",
       "coverage": "Teskerti · tickets & screenings · published dates",
-      "pagesChecked": 12,
-      "eventsFound": 32,
-      "errors": [
-        {
-          "url": "https://teskerti.tn/",
-          "error": "Collection page/time budget reached"
-        }
-      ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "pagesChecked": 7,
+      "eventsFound": 29,
+      "errors": [],
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -90,7 +85,7 @@
       "kind": "calendar",
       "status": "partial",
       "coverage": "Guichet · shows & events · published dates",
-      "pagesChecked": 4,
+      "pagesChecked": 5,
       "eventsFound": 1,
       "errors": [
         {
@@ -102,7 +97,7 @@
           "error": "HTTP Error 404: Not Found"
         }
       ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -114,14 +109,14 @@
       "status": "partial",
       "coverage": "Meeps · Tunis agenda · published dates",
       "pagesChecked": 45,
-      "eventsFound": 21,
+      "eventsFound": 19,
       "errors": [
         {
           "url": "https://joinmeeps.com/fr/playlist/quoi-faire-a-tunis-e00w0dzv",
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -135,7 +130,7 @@
       "pagesChecked": 1,
       "eventsFound": 2,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -149,7 +144,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -168,7 +163,7 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -182,7 +177,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -201,7 +196,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -210,13 +205,18 @@
       "name": "Institut français de Tunisie",
       "url": "https://www.institutfrancais-tunisie.com/agenda/",
       "kind": "calendar",
-      "status": "monitor_only",
+      "status": "error",
       "coverage": "Institut français de Tunisie · published dates",
       "pagesChecked": 1,
       "eventsFound": 0,
-      "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "rootSuccess": true,
+      "errors": [
+        {
+          "url": "https://www.institutfrancais-tunisie.com/agenda/",
+          "error": "Cannot verify robots policy"
+        }
+      ],
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "rootSuccess": false,
       "cancelledUrls": []
     },
     {
@@ -229,7 +229,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -248,7 +248,7 @@
           "error": "Redirect outside configured source"
         }
       ],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -260,9 +260,9 @@
       "status": "ok",
       "coverage": "AIO Events · public listings · published dates",
       "pagesChecked": 1,
-      "eventsFound": 1,
+      "eventsFound": 2,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -276,7 +276,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -290,7 +290,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     }
@@ -311,7 +311,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -335,7 +335,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -359,7 +359,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -394,474 +394,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7"
         }
-      ]
-    },
-    {
-      "id": "530de72a20a2b7a7",
-      "title": "Tunisia Art Fair",
-      "category": "community",
-      "start": "2026-11-26T10:00:00+01:00",
-      "end": "2026-11-29T18:30:00+01:00",
-      "dateOnly": false,
-      "location": "Parc des Expositions du Kram, Le Kram, Tunis, Tunisia",
-      "summary": "Community event at Parc des Expositions du Kram, Le Kram, Tunis, Tunisia.",
-      "url": "https://joinmeeps.com/fr/event/tunisia-art-fair-1f4kq3wt",
-      "sourceId": "meeps",
-      "sourceName": "Meeps · Tunis agenda",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Meeps · Tunis agenda",
-          "url": "https://joinmeeps.com/fr/event/tunisia-art-fair-1f4kq3wt"
-        }
-      ]
-    },
-    {
-      "id": "9661b3627460df48",
-      "title": "DÉCLIK 2.0",
-      "category": "community",
-      "start": "2026-11-28T19:00:00+01:00",
-      "end": "2026-11-29T02:00:00+01:00",
-      "dateOnly": false,
-      "location": "La Soukra",
-      "summary": "Community event at La Soukra.",
-      "url": "https://tunis.events/events/ext_mnGo93/declik-20-la-soukra",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_mnGo93/declik-20-la-soukra"
-        }
       ],
       "stale": true
-    },
-    {
-      "id": "ce53f050e00c57cc",
-      "title": "Circus Edition",
-      "category": "community",
-      "start": "2026-11-28T20:00:00+01:00",
-      "end": "2026-11-29T04:00:00+01:00",
-      "dateOnly": false,
-      "location": "Hôtel Acqua Viva Gammarth",
-      "summary": "Community event at Hôtel Acqua Viva Gammarth.",
-      "url": "https://tunis.events/events/ext_mwlqX3/circus-edition-hotel-acqua-viva-gammarth",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_mwlqX3/circus-edition-hotel-acqua-viva-gammarth"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "7a4aa570eace75a4",
-      "title": "krossroads & Karim Siala",
-      "category": "community",
-      "start": "2026-11-28T20:00:00+01:00",
-      "end": "2026-11-29T04:00:00+01:00",
-      "dateOnly": false,
-      "location": "Trinidad Club",
-      "summary": "Community event at Trinidad Club.",
-      "url": "https://tunis.events/events/ext_3A06Jm/krossroads-karim-siala-trinidad-club",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_3A06Jm/krossroads-karim-siala-trinidad-club"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "99ce38ded89fd57f",
-      "title": "Mortadha Ftiti En Concert \" El Carnaval \"",
-      "category": "live-music",
-      "start": "2026-11-28T20:00:00+01:00",
-      "end": "2026-11-29T04:00:00+01:00",
-      "dateOnly": false,
-      "location": "GOLDEN CARTHAGE TUNIS",
-      "summary": "Live music at GOLDEN CARTHAGE TUNIS.",
-      "url": "https://tunis.events/events/ext_mqGo48/mortadha-ftiti-en-concert-el-carnaval-golden-carthage-tunis",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_mqGo48/mortadha-ftiti-en-concert-el-carnaval-golden-carthage-tunis"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "da428c39b3d088c4",
-      "title": "عشاق المزود هادي دنيا و هشام سلام",
-      "category": "community",
-      "start": "2026-11-28T20:00:00+01:00",
-      "end": "2026-11-29T05:00:00+01:00",
-      "dateOnly": false,
-      "location": "Game Art Park",
-      "summary": "Community event at Game Art Park.",
-      "url": "https://tunis.events/events/ext_8JKzok/%D8%B9%D8%B4%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%B2%D9%88%D8%AF-%D9%87%D8%A7%D8%AF%D9%8A-%D8%AF%D9%86%D9%8A%D8%A7-%D9%88-%D9%87%D8%B4%D8%A7%D9%85-%D8%B3%D9%84%D8%A7%D9%85-game-art-park",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_8JKzok/%D8%B9%D8%B4%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D8%B2%D9%88%D8%AF-%D9%87%D8%A7%D8%AF%D9%8A-%D8%AF%D9%86%D9%8A%D8%A7-%D9%88-%D9%87%D8%B4%D8%A7%D9%85-%D8%B3%D9%84%D8%A7%D9%85-game-art-park"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "eb957366826da2c8",
-      "title": "Circus Edition",
-      "category": "arts-culture",
-      "start": "2026-11-28T20:00:00+01:00",
-      "end": "2026-11-29T04:00:00+01:00",
-      "dateOnly": false,
-      "location": "Hôtel Acqua Viva Gammarth, Zone touristique Les Côtes de Carthage, Gammarth 2078, Tunisie",
-      "summary": "Cultural event at Hôtel Acqua Viva Gammarth, Zone touristique Les Côtes de Carthage, Gammarth 2078, Tunisie.",
-      "url": "https://joinmeeps.com/fr/event/circus-edition-eew881tk",
-      "sourceId": "meeps",
-      "sourceName": "Meeps · Tunis agenda",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Meeps · Tunis agenda",
-          "url": "https://joinmeeps.com/fr/event/circus-edition-eew881tk"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "2bdcf32f882f50e0",
-      "title": "Rabeh Trio",
-      "category": "community",
-      "start": "2026-11-28T20:30:00+01:00",
-      "end": "2026-11-29T01:00:00+01:00",
-      "dateOnly": false,
-      "location": "Boeuf sur le toit + Boeuffy + Jardin du boeuf",
-      "summary": "Community event at Boeuf sur le toit + Boeuffy + Jardin du boeuf.",
-      "url": "https://tunis.events/events/ext_3PzeDk/rabeh-trio-boeuf-sur-le-toit-boeuffy-jardin-du-boeuf",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_3PzeDk/rabeh-trio-boeuf-sur-le-toit-boeuffy-jardin-du-boeuf"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "694b25faf2f94879",
-      "title": "Mehdi Chetila Live @L Onzieme Rooftop",
-      "category": "community",
-      "start": "2026-11-28T20:30:00+01:00",
-      "end": "2026-11-29T00:30:00+01:00",
-      "dateOnly": false,
-      "location": "Tunis Marriott Hotel",
-      "summary": "Community event at Tunis Marriott Hotel.",
-      "url": "https://tunis.events/events/ext_8pj1em/mehdi-chetila-live-l-onzieme-rooftop-tunis-marriott-hotel",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_8pj1em/mehdi-chetila-live-l-onzieme-rooftop-tunis-marriott-hotel"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "8241fe9f2844690e",
-      "title": "Wathik",
-      "category": "community",
-      "start": "2026-11-28T21:00:00+01:00",
-      "end": "2026-11-29T02:00:00+01:00",
-      "dateOnly": false,
-      "location": "Radisson Blu Hotel & Convention Center, Tunis",
-      "summary": "Community event at Radisson Blu Hotel & Convention Center, Tunis.",
-      "url": "https://tunis.events/events/ext_3bXP0k/wathik-radisson-blu-hotel-convention-center-tunis",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_3bXP0k/wathik-radisson-blu-hotel-convention-center-tunis"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "4279c358c6aecb6d",
-      "title": "Soirée regency Hammamet",
-      "category": "parties",
-      "start": "2026-11-28T22:00:00+01:00",
-      "end": "2026-11-29T01:00:00+01:00",
-      "dateOnly": false,
-      "location": "Regency Tunis Medina Hotels & Resorts",
-      "summary": "Party at Regency Tunis Medina Hotels & Resorts.",
-      "url": "https://tunis.events/events/ext_8vRpl8/soiree-regency-hammamet-regency-tunis-medina-hotels-resorts",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_8vRpl8/soiree-regency-hammamet-regency-tunis-medina-hotels-resorts"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "9a49220c05ca5c2c",
-      "title": "Alf lila w lila",
-      "category": "community",
-      "start": "2026-11-28T22:00:00+01:00",
-      "end": "2026-11-29T05:00:00+01:00",
-      "dateOnly": false,
-      "location": "zone gammarth",
-      "summary": "Community event at zone gammarth.",
-      "url": "https://tunis.events/events/ext_3xlRj3/alf-lila-w-lila-zone-gammarth",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-28T05:34:22.544195+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_3xlRj3/alf-lila-w-lila-zone-gammarth"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "6d5d53fa066a9687",
-      "title": "Zyoland",
-      "category": "community",
-      "start": "2026-11-29T00:00:00+01:00",
-      "end": "2026-11-29T23:59:59.999000+01:00",
-      "dateOnly": false,
-      "location": "Grafiflow V7JH+6J7",
-      "summary": "Community event at Grafiflow V7JH+6J7.",
-      "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7"
-        }
-      ]
-    },
-    {
-      "id": "a715056a35ff1d6e",
-      "title": "Billie à la croisée des mondes 29/11",
-      "category": "cinema",
-      "start": "2026-11-29T14:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/billie-a-la-croisee-des-mondes-2911",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/billie-a-la-croisee-des-mondes-2911"
-        }
-      ]
-    },
-    {
-      "id": "61572cf7ce0996c9",
-      "title": "Dar el 3ers 29/11",
-      "category": "cinema",
-      "start": "2026-11-29T16:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/dar-el-3ers-2911",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/dar-el-3ers-2911"
-        }
-      ]
-    },
-    {
-      "id": "92a1ab0aed9092a1",
-      "title": "Pierre et le Loup (S. Prokofiev)",
-      "category": "arts-culture",
-      "start": "2026-11-29T18:00:00+01:00",
-      "end": "2026-11-29T19:00:00+01:00",
-      "dateOnly": false,
-      "location": "Russian House",
-      "summary": "Cultural event at Russian House.",
-      "url": "https://tunis.events/events/kQnARm/pierre-et-le-loup-s-prokofiev-russian-house",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/kQnARm/pierre-et-le-loup-s-prokofiev-russian-house"
-        }
-      ]
-    },
-    {
-      "id": "91d2b2d46ab9a0e9",
-      "title": "Bambino",
-      "category": "community",
-      "start": "2026-11-29T18:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/bambino",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/bambino"
-        }
-      ]
-    },
-    {
-      "id": "a58d2b98ce59f964",
-      "title": "Pierre et le Loup",
-      "category": "community",
-      "start": "2026-11-29T18:00:00+01:00",
-      "end": "2026-11-29T19:00:00+01:00",
-      "dateOnly": false,
-      "location": "Maison Russe, 34 avenue de la Liberté, 1002 Tunis, Tunisie",
-      "summary": "Community event at Maison Russe, 34 avenue de la Liberté, 1002 Tunis, Tunisie.",
-      "url": "https://joinmeeps.com/fr/event/pierre-et-le-loup-ehvfxdka",
-      "sourceId": "meeps",
-      "sourceName": "Meeps · Tunis agenda",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Meeps · Tunis agenda",
-          "url": "https://joinmeeps.com/fr/event/pierre-et-le-loup-ehvfxdka"
-        }
-      ]
-    },
-    {
-      "id": "7132173a8f487055",
-      "title": "Bakma le 29/11",
-      "category": "cinema",
-      "start": "2026-11-29T18:45:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/bakma-le-2911",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/bakma-le-2911"
-        }
-      ]
     },
     {
       "id": "be752fba763ea5d8",
@@ -885,7 +419,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_8LWPO3/fahmi-riahi-live-golden-carthage-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "a382492b10b803a2",
@@ -909,31 +444,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_3aOAXk/laazara-x-tarabiscote-trinidad-club"
         }
-      ]
-    },
-    {
-      "id": "b57da75a66a3a5ff",
-      "title": "Je m'appelle Clara 29/11",
-      "category": "cinema",
-      "start": "2026-11-29T21:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/je-mappelle-clara-2911",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/je-mappelle-clara-2911"
-        }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "f8b1f99df8eb247c",
@@ -950,7 +462,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -974,7 +486,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -998,7 +510,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1022,12 +534,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/paper-tiger-3011"
+        }
+      ]
+    },
+    {
+      "id": "43d2f5a901c4e71c",
+      "title": "Weekend 30/11",
+      "category": "cinema",
+      "start": "2026-11-30T21:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Ciné Alhambra Zéphyr",
+      "summary": "Film screening at Ciné Alhambra Zéphyr.",
+      "url": "https://teskerti.tn/evenement/weekend-3011",
+      "sourceId": "teskerti",
+      "sourceName": "Teskerti · tickets & screenings",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Teskerti · tickets & screenings",
+          "url": "https://teskerti.tn/evenement/weekend-3011"
         }
       ]
     },
@@ -1046,12 +582,40 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/the-9th-anniversary-tournament-club-de-gammarth"
+        }
+      ]
+    },
+    {
+      "id": "d141f0914c9590ec",
+      "title": "Sweaty Yoga with Nicole Skarpness",
+      "category": "wellness",
+      "start": "2026-12-01T19:00:00+01:00",
+      "end": "2026-12-01T20:30:00+01:00",
+      "dateOnly": false,
+      "location": "Sociale.",
+      "summary": "Wellness session at Sociale..",
+      "url": "https://tunis.events/events/mnMKZk/sweaty-yoga-with-nicole-skarpness-sociale",
+      "sourceId": "sociale",
+      "sourceName": "Sociale · Sidi Bou Saïd",
+      "sourceKind": "organizer",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Sociale · Sidi Bou Saïd",
+          "url": "https://tunis.events/events/mnMKZk/sweaty-yoga-with-nicole-skarpness-sociale"
+        },
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/mnMKZk/sweaty-yoga-with-nicole-skarpness-sociale"
         }
       ]
     },
@@ -1070,7 +634,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1094,7 +658,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1118,7 +682,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1142,7 +706,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1166,7 +730,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1190,7 +754,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1214,7 +778,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1238,7 +802,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1262,7 +826,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1286,7 +850,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1310,7 +874,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1334,7 +898,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1358,7 +922,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1382,7 +946,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1406,12 +970,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/regenesis-5-groupes-sur-scene-4wevrjwr"
+        }
+      ]
+    },
+    {
+      "id": "69e30d346e582151",
+      "title": "8KM 8 STATIONS À SIDI DHRIF MARSA",
+      "category": "community",
+      "start": "2026-12-05T14:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Parc Sidi Dhrif",
+      "summary": "Community event at Parc Sidi Dhrif.",
+      "url": "https://aio.events/e/8km-8-stations-a-sidi-dhrif-marsa",
+      "sourceId": "aio",
+      "sourceName": "AIO Events · public listings",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "AIO Events · public listings",
+          "url": "https://aio.events/e/8km-8-stations-a-sidi-dhrif-marsa"
         }
       ]
     },
@@ -1430,7 +1018,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1454,7 +1042,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1478,7 +1066,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1502,7 +1090,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1526,7 +1114,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1550,7 +1138,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1574,7 +1162,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1598,7 +1186,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1622,7 +1210,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1646,7 +1234,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1670,7 +1258,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1694,7 +1282,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1743,7 +1331,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1767,12 +1355,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/najla-ettounseya"
+        }
+      ]
+    },
+    {
+      "id": "efc2784b36183fd3",
+      "title": "DooNot Groove 2",
+      "category": "community",
+      "start": "2026-12-09T20:00:00+01:00",
+      "end": "2026-12-10T04:30:00+01:00",
+      "dateOnly": false,
+      "location": "AÏNA",
+      "summary": "Community event at AÏNA.",
+      "url": "https://tunis.events/events/ext_kQQK6k/doonot-groove-2-aina",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_kQQK6k/doonot-groove-2-aina"
         }
       ]
     },
@@ -1798,7 +1410,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_kQQK6k/doonot-groove-2-aina"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "89833c67eaf87aa5",
@@ -1815,7 +1428,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1839,7 +1452,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1863,7 +1476,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1887,7 +1500,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1911,7 +1524,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1935,7 +1548,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1959,7 +1572,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1971,21 +1584,25 @@
     {
       "id": "f0d1ed51fcbe4eab",
       "title": "Zied gharsa",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2026-12-13T18:30:00+01:00",
-      "end": null,
+      "end": "2026-12-13T20:30:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/zied-gharsa",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_37NBpm/zied-gharsa-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_37NBpm/zied-gharsa-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/zied-gharsa"
@@ -2014,7 +1631,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_37NBpm/zied-gharsa-theatre-municipal-de-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "f21cf3506a73d21c",
@@ -2031,7 +1649,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2055,7 +1673,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2079,7 +1697,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2103,7 +1721,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2127,7 +1745,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2139,21 +1757,25 @@
     {
       "id": "b6c35de8df4e4bdb",
       "title": "Tounsi w noss",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2026-12-17T20:00:00+01:00",
-      "end": null,
+      "end": "2026-12-17T22:00:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/tounsi-w-noss",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_krGLGm/tounsi-w-noss-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_krGLGm/tounsi-w-noss-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/tounsi-w-noss"
@@ -2182,7 +1804,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_krGLGm/tounsi-w-noss-theatre-municipal-de-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "0af4d7b4df172fcc",
@@ -2199,7 +1822,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2223,7 +1846,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2233,23 +1856,75 @@
       ]
     },
     {
-      "id": "7cd5bc7901902da6",
-      "title": "WATAR",
+      "id": "011270620369a47a",
+      "title": "Touskié tounsi",
       "category": "community",
-      "start": "2026-12-18T20:00:00+01:00",
+      "start": "2026-12-18T19:00:00+01:00",
+      "end": "2026-12-18T21:00:00+01:00",
+      "dateOnly": false,
+      "location": "Centre Culturel et Sportif de la Jeunesse d’El menzeh",
+      "summary": "Community event at Centre Culturel et Sportif de la Jeunesse d’El menzeh.",
+      "url": "https://tunis.events/events/ext_3A0nam/touskie-tounsi-centre-culturel-et-sportif-de-la-jeunesse-del-menzeh",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_3A0nam/touskie-tounsi-centre-culturel-et-sportif-de-la-jeunesse-del-menzeh"
+        }
+      ]
+    },
+    {
+      "id": "a635dade718deac3",
+      "title": "Touskié tounsi",
+      "category": "community",
+      "start": "2026-12-18T19:00:00+01:00",
       "end": null,
       "dateOnly": false,
-      "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/watar",
+      "location": "Centre Culturel Menzah 6",
+      "summary": "Community event at Centre Culturel Menzah 6.",
+      "url": "https://teskerti.tn/evenement/touskie-tounsi",
       "sourceId": "teskerti",
       "sourceName": "Teskerti · tickets & screenings",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Teskerti · tickets & screenings",
+          "url": "https://teskerti.tn/evenement/touskie-tounsi"
+        }
+      ]
+    },
+    {
+      "id": "7cd5bc7901902da6",
+      "title": "WATAR",
+      "category": "arts-culture",
+      "start": "2026-12-18T20:00:00+01:00",
+      "end": "2026-12-18T22:00:00+01:00",
+      "dateOnly": false,
+      "location": "Théâtre municipal de Tunis",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_3aOKgk/watar-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_3aOKgk/watar-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/watar"
@@ -2278,7 +1953,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_3aOKgk/watar-theatre-municipal-de-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "0dfb7b103e04f05a",
@@ -2295,7 +1971,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2307,21 +1983,25 @@
     {
       "id": "36c57aab47be06e9",
       "title": "Nawbit Gharam",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2026-12-19T20:30:00+01:00",
-      "end": null,
+      "end": "2026-12-19T22:30:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/nawbit-gharam",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_37NDQm/nawbit-gharam-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_37NDQm/nawbit-gharam-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/nawbit-gharam"
@@ -2350,7 +2030,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_37NDQm/nawbit-gharam-theatre-municipal-de-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "6a93a4d57debec8b",
@@ -2367,7 +2048,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2391,7 +2072,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2403,21 +2084,25 @@
     {
       "id": "c3009bcd812474c1",
       "title": "Voix de femmes",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2026-12-20T18:00:00+01:00",
-      "end": null,
+      "end": "2026-12-20T20:00:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/voix-de-femmes",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_8Bpe5m/voix-de-femmes-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_8Bpe5m/voix-de-femmes-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/voix-de-femmes"
@@ -2446,7 +2131,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_8Bpe5m/voix-de-femmes-theatre-municipal-de-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "d51694ee36bff039",
@@ -2463,7 +2149,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2475,21 +2161,25 @@
     {
       "id": "57c7f95a4d5e36c9",
       "title": "Flashback 90s 80s le 22/12",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2026-12-22T19:30:00+01:00",
-      "end": null,
+      "end": "2026-12-22T21:30:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/flashback-90s-80s-le-2212",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_8ylO63/flashback-90s-80s-le-2212-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_8ylO63/flashback-90s-80s-le-2212-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/flashback-90s-80s-le-2212"
@@ -2518,7 +2208,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_8ylO63/flashback-90s-80s-le-2212-theatre-municipal-de-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "a9d0c1545b72b569",
@@ -2535,7 +2226,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2559,7 +2250,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2583,7 +2274,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2595,21 +2286,25 @@
     {
       "id": "44329af041f3a50f",
       "title": "Weld Talyani",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2026-12-24T19:00:00+01:00",
-      "end": null,
+      "end": "2026-12-24T21:00:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/weld-talyani",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_kV2wOk/weld-talyani-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_kV2wOk/weld-talyani-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/weld-talyani"
@@ -2638,7 +2333,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_kV2wOk/weld-talyani-theatre-municipal-de-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "6bae0df01f4f64b0",
@@ -2655,15 +2351,14 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-25T06:15:35.509421+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_kX2aa3/el-besta-institut-francais-de-tunisie"
         }
-      ],
-      "stale": true
+      ]
     },
     {
       "id": "61517dba9014a81f",
@@ -2680,7 +2375,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2704,12 +2399,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_k6Dee3/event-loco-more-than-an-event-lieu-secret"
+        }
+      ]
+    },
+    {
+      "id": "08e1838af7ecb963",
+      "title": "Ramy Ayach",
+      "category": "community",
+      "start": "2026-12-31T21:00:00+01:00",
+      "end": "2027-01-01T03:00:00+01:00",
+      "dateOnly": false,
+      "location": "Radisson Blu Hotel & Convention Center, Tunis",
+      "summary": "Community event at Radisson Blu Hotel & Convention Center, Tunis.",
+      "url": "https://tunis.events/events/ext_3Pzy7k/ramy-ayach-radisson-blu-hotel-convention-center-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_3Pzy7k/ramy-ayach-radisson-blu-hotel-convention-center-tunis"
         }
       ]
     },
@@ -2735,7 +2454,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_3Pzy7k/ramy-ayach-radisson-blu-hotel-convention-center-tunis"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "149fa31d714f2183",
@@ -2752,7 +2472,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2776,7 +2496,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2800,7 +2520,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Multi-stop travel retreat including Tunis and southern Tunisia. Confirm the itinerary with the organizer.",
-      "checkedAt": "2026-11-29T04:31:00.835189+01:00",
+      "checkedAt": "2026-11-30T04:58:48.091227+01:00",
       "personallyTested": false,
       "sources": [
         {
