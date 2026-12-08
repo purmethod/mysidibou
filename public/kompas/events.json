@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T05:03:02.770206+01:00",
+  "updatedAt": "2026-12-08T09:02:09.680779+01:00",
   "timezone": "Africa/Tunis",
   "horizonMonths": 12,
   "refreshSchedule": {
@@ -20,14 +20,14 @@
       "status": "partial",
       "coverage": "Public calendars across Tunis, Sidi Bou Saïd, Carthage, La Marsa and Gammarth",
       "pagesChecked": 90,
-      "eventsFound": 71,
+      "eventsFound": 77,
       "errors": [
         {
           "url": "https://tunis.events/",
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -46,7 +46,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -60,7 +60,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -72,9 +72,9 @@
       "status": "ok",
       "coverage": "Teskerti · tickets & screenings · published dates",
       "pagesChecked": 11,
-      "eventsFound": 39,
+      "eventsFound": 41,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -97,7 +97,7 @@
           "error": "HTTP Error 404: Not Found"
         }
       ],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -111,7 +111,7 @@
       "pagesChecked": 37,
       "eventsFound": 16,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -125,7 +125,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -139,7 +139,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -158,7 +158,7 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -172,7 +172,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -191,7 +191,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -205,7 +205,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -219,7 +219,7 @@
       "pagesChecked": 1,
       "eventsFound": 2,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -238,7 +238,7 @@
           "error": "Redirect outside configured source"
         }
       ],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -252,7 +252,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -266,7 +266,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -280,7 +280,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     }
@@ -301,7 +301,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -325,7 +325,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -349,7 +349,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -373,7 +373,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -401,7 +401,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -425,7 +425,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -449,7 +449,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -459,151 +459,26 @@
       ]
     },
     {
-      "id": "b89eb3ac8261d86d",
-      "title": "Hishek Bishek Show By DJ Alvez",
-      "category": "parties",
-      "start": "2026-12-06T10:00:00+01:00",
-      "end": "2026-12-07T07:00:00+01:00",
-      "dateOnly": false,
-      "location": "Hôtel Acqua Viva Gammarth",
-      "summary": "Party at Hôtel Acqua Viva Gammarth.",
-      "url": "https://tunis.events/events/ext_3GQMxk/hishek-bishek-show-by-dj-alvez-hotel-acqua-viva-gammarth",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T04:43:27.124439+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_3GQMxk/hishek-bishek-show-by-dj-alvez-hotel-acqua-viva-gammarth"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "5b7df6913ea1491d",
-      "title": "Laazara liveband X Tarabiscoté 50%",
-      "category": "community",
-      "start": "2026-12-06T20:00:00+01:00",
-      "end": "2026-12-07T04:00:00+01:00",
-      "dateOnly": false,
-      "location": "Trinidad Club",
-      "summary": "Community event at Trinidad Club.",
-      "url": "https://tunis.events/events/ext_kgJNY8/laazara-liveband-x-tarabiscote-50-trinidad-club",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T04:43:27.124439+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_kgJNY8/laazara-liveband-x-tarabiscote-50-trinidad-club"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "f061296c9ae7041a",
-      "title": "Karaoké",
-      "category": "community",
-      "start": "2026-12-06T20:00:00+01:00",
-      "end": "2026-12-07T01:00:00+01:00",
-      "dateOnly": false,
-      "location": "Radisson Blu Hotel & Convention Center, Tunis",
-      "summary": "Community event at Radisson Blu Hotel & Convention Center, Tunis.",
-      "url": "https://tunis.events/events/ext_moGjrm/karaoke-radisson-blu-hotel-convention-center-tunis",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T04:43:27.124439+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_moGjrm/karaoke-radisson-blu-hotel-convention-center-tunis"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "f1c38639927ba896",
-      "title": "Fahmi Riahi Live Band",
-      "category": "live-music",
-      "start": "2026-12-06T20:00:00+01:00",
-      "end": "2026-12-07T04:00:00+01:00",
-      "dateOnly": false,
-      "location": "GOLDEN CARTHAGE TUNIS",
-      "summary": "Live music at GOLDEN CARTHAGE TUNIS.",
-      "url": "https://tunis.events/events/ext_8BpMvm/fahmi-riahi-live-band-golden-carthage-tunis",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-06T04:43:27.124439+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_8BpMvm/fahmi-riahi-live-band-golden-carthage-tunis"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "598627a7a5d58bd3",
-      "title": "Hishek Bishek Show By DJ Alvez",
-      "category": "parties",
-      "start": "2026-12-06T23:00:00+01:00",
-      "end": "2026-12-07T07:00:00+01:00",
-      "dateOnly": false,
-      "location": "Hôtel Acqua Viva Gammarth",
-      "summary": "Party at Hôtel Acqua Viva Gammarth.",
-      "url": "https://tunis.events/events/ext_3GQMxk/hishek-bishek-show-by-dj-alvez-hotel-acqua-viva-gammarth",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-05T05:07:19.930181+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_3GQMxk/hishek-bishek-show-by-dj-alvez-hotel-acqua-viva-gammarth"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "ec573b2becce449d",
-      "title": "sahbbek rajel 3 07/12",
+      "id": "4dadd8cea51f4eac",
+      "title": "Sahbek rajlek 3 08/12",
       "category": "cinema",
-      "start": "2026-12-07T15:00:00+01:00",
+      "start": "2026-12-08T15:00:00+01:00",
       "end": null,
       "dateOnly": false,
       "location": "Ciné Alhambra Zéphyr",
       "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/sahbbek-rajel-3-0712",
+      "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0812",
       "sourceId": "teskerti",
       "sourceName": "Teskerti · tickets & screenings",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/sahbbek-rajel-3-0712"
+          "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0812"
         }
       ]
     },
@@ -622,7 +497,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -675,12 +550,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/padel-connection-kynvajsa"
+        }
+      ]
+    },
+    {
+      "id": "46a8dd2bab10d908",
+      "title": "sahbek rajel 3 09/12",
+      "category": "cinema",
+      "start": "2026-12-09T15:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Ciné Alhambra Zéphyr",
+      "summary": "Film screening at Ciné Alhambra Zéphyr.",
+      "url": "https://teskerti.tn/evenement/sahbek-rajel-3-0912",
+      "sourceId": "teskerti",
+      "sourceName": "Teskerti · tickets & screenings",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Teskerti · tickets & screenings",
+          "url": "https://teskerti.tn/evenement/sahbek-rajel-3-0912"
         }
       ]
     },
@@ -699,7 +598,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -727,7 +626,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -751,7 +650,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -775,7 +674,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -799,12 +698,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/doonot-groove-2-zvhp8q8z"
+        }
+      ]
+    },
+    {
+      "id": "190d6087ef9e84f0",
+      "title": "Sahbek rajlek 3 10/12",
+      "category": "cinema",
+      "start": "2026-12-10T15:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Ciné Alhambra Zéphyr",
+      "summary": "Film screening at Ciné Alhambra Zéphyr.",
+      "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-1012",
+      "sourceId": "teskerti",
+      "sourceName": "Teskerti · tickets & screenings",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Teskerti · tickets & screenings",
+          "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-1012"
         }
       ]
     },
@@ -823,7 +746,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -847,7 +770,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -871,7 +794,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -895,12 +818,92 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/hicham-haddad-les-accuses-du-rire-1q90fqdn"
+        }
+      ]
+    },
+    {
+      "id": "89e177bb4e3b6330",
+      "title": "Christmas Market",
+      "category": "workshops",
+      "start": "2026-12-11T00:00:00+01:00",
+      "end": "2026-12-11T23:59:59.999000+01:00",
+      "dateOnly": false,
+      "location": "Sociale.",
+      "summary": "Workshop at Sociale..",
+      "url": "https://tunis.events/events/k4bRJ3/christmas-market-sociale",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/k4bRJ3/christmas-market-sociale"
+        }
+      ]
+    },
+    {
+      "id": "79ae9fb1cf42ecea",
+      "title": "Christmas Market",
+      "category": "workshops",
+      "start": "2026-12-11T13:00:00+01:00",
+      "end": "2026-12-13T18:00:00+01:00",
+      "dateOnly": false,
+      "location": "Sociale.",
+      "summary": "Workshop at Sociale..",
+      "url": "https://tunis.events/events/k4bRJ3/christmas-market-sociale",
+      "sourceId": "sociale",
+      "sourceName": "Sociale · Sidi Bou Saïd",
+      "sourceKind": "organizer",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Sociale · Sidi Bou Saïd",
+          "url": "https://tunis.events/events/k4bRJ3/christmas-market-sociale"
+        },
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/k4bRJ3/christmas-market-sociale"
+        }
+      ]
+    },
+    {
+      "id": "7b0c7e4bd79dedcc",
+      "title": "Christmas Market Workshop : Kids Sketching Workshop with Molka Brk",
+      "category": "workshops",
+      "start": "2026-12-11T16:00:00+01:00",
+      "end": "2026-12-11T18:00:00+01:00",
+      "dateOnly": false,
+      "location": "Sociale.",
+      "summary": "Workshop at Sociale..",
+      "url": "https://tunis.events/events/31vRz8/christmas-market-workshop-kids-sketching-workshop-with-molka-brk-sociale",
+      "sourceId": "sociale",
+      "sourceName": "Sociale · Sidi Bou Saïd",
+      "sourceKind": "organizer",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Sociale · Sidi Bou Saïd",
+          "url": "https://tunis.events/events/31vRz8/christmas-market-workshop-kids-sketching-workshop-with-molka-brk-sociale"
+        },
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/31vRz8/christmas-market-workshop-kids-sketching-workshop-with-molka-brk-sociale"
         }
       ]
     },
@@ -944,7 +947,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -968,7 +971,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -992,7 +995,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1016,7 +1019,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1040,12 +1043,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/ouverture-des-journees-cinematographiques-de-carthage-jcc-99tpra23"
+        }
+      ]
+    },
+    {
+      "id": "9b807b53a2dfed33",
+      "title": "Quantum vision alignment",
+      "category": "community",
+      "start": "2026-12-12T16:00:00+01:00",
+      "end": "2026-12-12T19:00:00+01:00",
+      "dateOnly": false,
+      "location": "El Manar 2",
+      "summary": "Community event at El Manar 2.",
+      "url": "https://tunis.events/events/3xOY5m/quantum-vision-alignment-el-manar-2",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/3xOY5m/quantum-vision-alignment-el-manar-2"
         }
       ]
     },
@@ -1064,7 +1091,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1074,6 +1101,30 @@
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/3aYz73/christmas-market-workshop-tea-making-workshop-with-temps-the-sociale"
+        }
+      ]
+    },
+    {
+      "id": "4cbb43f57b9f13e3",
+      "title": "COLORS INDOOR - A COLORING SESSION BY PINAYA",
+      "category": "community",
+      "start": "2026-12-12T18:00:00+01:00",
+      "end": "2026-12-12T22:00:00+01:00",
+      "dateOnly": false,
+      "location": "L'écurie (private cultural club)",
+      "summary": "Community event at L'écurie (private cultural club).",
+      "url": "https://tunis.events/events/8JQgP3/colors-indoor-a-coloring-session-by-pinaya-lecurie-private-cultural-club",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/8JQgP3/colors-indoor-a-coloring-session-by-pinaya-lecurie-private-cultural-club"
         }
       ]
     },
@@ -1092,7 +1143,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1116,7 +1167,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1140,7 +1191,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1171,7 +1222,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/kgqKM3/kutsxinside"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "914fa172861e8a0f",
@@ -1188,7 +1240,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1212,12 +1264,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/3DRWbk/connivences-121226-aina"
+        }
+      ]
+    },
+    {
+      "id": "7ada2fd731f533f1",
+      "title": "Pizzagram X El Koury",
+      "category": "community",
+      "start": "2026-12-13T13:00:00+01:00",
+      "end": "2026-12-13T19:00:00+01:00",
+      "dateOnly": false,
+      "location": "El koury Events",
+      "summary": "Community event at El koury Events.",
+      "url": "https://tunis.events/events/3N5G4m/pizzagram-x-el-koury-el-koury-events",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/3N5G4m/pizzagram-x-el-koury-el-koury-events"
         }
       ]
     },
@@ -1236,7 +1312,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1289,7 +1365,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1313,7 +1389,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1366,7 +1442,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1390,7 +1466,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1414,7 +1490,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1442,7 +1518,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1541,7 +1617,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1565,7 +1641,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1618,7 +1694,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1642,7 +1718,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1666,12 +1742,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/klvKV3/soiree-raclette-el-koury-1-el-koury-events"
+        }
+      ]
+    },
+    {
+      "id": "b41f08994b2c57d6",
+      "title": "Open Screening: HOME ALONE",
+      "category": "cinema",
+      "start": "2026-12-18T19:00:00+01:00",
+      "end": "2026-12-18T21:00:00+01:00",
+      "dateOnly": false,
+      "location": "Sociale Sidi Bou Said",
+      "summary": "Film screening at Sociale Sidi Bou Said.",
+      "url": "https://tunis.events/events/krnVlk/open-screening-home-alone-sociale-sidi-bou-said",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/krnVlk/open-screening-home-alone-sociale-sidi-bou-said"
         }
       ]
     },
@@ -1697,7 +1797,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_3A0nam/touskie-tounsi-centre-culturel-et-sportif-de-la-jeunesse-del-menzeh"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "a635dade718deac3",
@@ -1714,7 +1815,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1738,7 +1839,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1802,7 +1903,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/3b2Na3/wellness-workshop-the-cycle-of-our-hormones-with-evelina-llewellyn-sociale"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "0dfb7b103e04f05a",
@@ -1819,7 +1921,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1843,7 +1945,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1867,7 +1969,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1920,7 +2022,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1944,7 +2046,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1997,7 +2099,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2032,7 +2134,8 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/37nYrm/sweaty-yoga-with-nicole-skarpness-sociale"
         }
-      ]
+      ],
+      "stale": true
     },
     {
       "id": "57c7f95a4d5e36c9",
@@ -2049,7 +2152,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2077,7 +2180,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2151,7 +2254,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2175,7 +2278,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2203,7 +2306,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2227,7 +2330,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2280,7 +2383,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2304,7 +2407,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2357,7 +2460,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2406,7 +2509,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2430,7 +2533,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2454,7 +2557,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2482,7 +2585,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2506,7 +2609,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2530,7 +2633,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2554,7 +2657,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2582,7 +2685,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2606,7 +2709,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2630,7 +2733,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2658,7 +2761,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2686,7 +2789,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2710,7 +2813,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2734,7 +2837,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2758,7 +2861,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2782,7 +2885,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Multi-stop travel retreat including Tunis and southern Tunisia. Confirm the itinerary with the organizer.",
-      "checkedAt": "2026-12-07T05:03:02.770206+01:00",
+      "checkedAt": "2026-12-08T09:02:09.680779+01:00",
       "personallyTested": false,
       "sources": [
         {
