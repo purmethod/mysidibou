@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T05:34:21.206647+01:00",
+  "updatedAt": "2026-12-30T04:16:28.482101+01:00",
   "timezone": "Africa/Tunis",
   "horizonMonths": 12,
   "refreshSchedule": {
@@ -20,14 +20,14 @@
       "status": "partial",
       "coverage": "Public calendars across Tunis, Sidi Bou Saïd, Carthage, La Marsa and Gammarth",
       "pagesChecked": 90,
-      "eventsFound": 80,
+      "eventsFound": 89,
       "errors": [
         {
           "url": "https://tunis.events/",
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -46,7 +46,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -60,7 +60,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -72,9 +72,9 @@
       "status": "ok",
       "coverage": "Teskerti · tickets & screenings · published dates",
       "pagesChecked": 11,
-      "eventsFound": 38,
+      "eventsFound": 37,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -97,7 +97,7 @@
           "error": "HTTP Error 404: Not Found"
         }
       ],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -108,10 +108,10 @@
       "kind": "calendar",
       "status": "ok",
       "coverage": "Meeps · Tunis agenda · published dates",
-      "pagesChecked": 17,
-      "eventsFound": 8,
+      "pagesChecked": 29,
+      "eventsFound": 13,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -125,7 +125,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -139,7 +139,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -158,7 +158,7 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -167,18 +167,13 @@
       "name": "YogaTribes · Tunisia retreats",
       "url": "https://yogamonde.yogatribes.com/fr/tunisie/",
       "kind": "organizer",
-      "status": "error",
+      "status": "ok",
       "coverage": "YogaTribes · Tunisia retreats · published dates",
       "pagesChecked": 1,
-      "eventsFound": 0,
-      "errors": [
-        {
-          "url": "https://yogamonde.yogatribes.com/fr/tunisie/",
-          "error": "<urlopen error [Errno -5] No address associated with hostname>"
-        }
-      ],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "rootSuccess": false,
+      "eventsFound": 1,
+      "errors": [],
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "rootSuccess": true,
       "cancelledUrls": []
     },
     {
@@ -204,7 +199,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -218,7 +213,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -232,7 +227,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -251,7 +246,7 @@
           "error": "Redirect outside configured source"
         }
       ],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -265,7 +260,7 @@
       "pagesChecked": 1,
       "eventsFound": 4,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -279,7 +274,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -293,7 +288,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     }
@@ -314,7 +309,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -338,7 +333,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -362,7 +357,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -386,7 +381,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -410,7 +405,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -434,12 +429,36 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Goethe-Institut Tunis",
           "url": "https://www.goethe.de/ins/tn/fr/ver.cfm"
+        }
+      ]
+    },
+    {
+      "id": "d76f1409476cd201",
+      "title": "Salon du livre",
+      "category": "community",
+      "start": "2026-12-11T00:00:00+01:00",
+      "end": "2027-01-03T23:59:00+01:00",
+      "dateOnly": false,
+      "location": "Parc des Expositions du Kram, Le Kram, Tunis",
+      "summary": "Community event at Parc des Expositions du Kram, Le Kram, Tunis.",
+      "url": "https://joinmeeps.com/fr/event/salon-du-livre-yjzz32kx",
+      "sourceId": "meeps",
+      "sourceName": "Meeps · Tunis agenda",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Meeps · Tunis agenda",
+          "url": "https://joinmeeps.com/fr/event/salon-du-livre-yjzz32kx"
         }
       ]
     },
@@ -458,7 +477,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -482,7 +501,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -506,7 +525,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -530,7 +549,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -554,7 +573,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -578,7 +597,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -588,59 +607,11 @@
       ]
     },
     {
-      "id": "c4712dbdf9fca1b8",
-      "title": "Zyoland",
-      "category": "community",
-      "start": "2026-12-29T10:00:00+01:00",
-      "end": "2026-12-29T23:59:59.999000+01:00",
-      "dateOnly": false,
-      "location": "Grafiflow V7JH+6J7",
-      "summary": "Community event at Grafiflow V7JH+6J7.",
-      "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7"
-        }
-      ]
-    },
-    {
-      "id": "8e2f409d77e193c2",
-      "title": "Sahbek Rajel 3 - Le 29/12",
-      "category": "cinema",
-      "start": "2026-12-29T15:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/sahbek-rajel-3-le-2912",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/sahbek-rajel-3-le-2912"
-        }
-      ]
-    },
-    {
       "id": "bb0e7f7de7a0c2e3",
       "title": "This week at MOLO",
       "category": "community",
       "start": "2026-12-29T18:00:00+01:00",
-      "end": "2026-12-29T23:59:59.999000+01:00",
+      "end": "2027-01-02T23:59:59.999000+01:00",
       "dateOnly": false,
       "location": "MOLO",
       "summary": "Community event at MOLO.",
@@ -650,7 +621,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -660,179 +631,11 @@
       ]
     },
     {
-      "id": "0a2160c165d94b94",
-      "title": "Hadoota le 29/12",
-      "category": "cinema",
-      "start": "2026-12-29T18:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/hadoota-le-2912",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/hadoota-le-2912"
-        }
-      ]
-    },
-    {
-      "id": "96f8b0bbab2583f0",
-      "title": "Orchestra men",
-      "category": "community",
-      "start": "2026-12-29T19:00:00+01:00",
-      "end": "2026-12-29T21:00:00+01:00",
-      "dateOnly": false,
-      "location": "Centre Culturel et Sportif de la Jeunesse d’El menzeh",
-      "summary": "Community event at Centre Culturel et Sportif de la Jeunesse d’El menzeh.",
-      "url": "https://tunis.events/events/ext_8Rz1R8/orchestra-men-centre-culturel-et-sportif-de-la-jeunesse-del-menzeh",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/ext_8Rz1R8/orchestra-men-centre-culturel-et-sportif-de-la-jeunesse-del-menzeh"
-        }
-      ]
-    },
-    {
-      "id": "61517dba9014a81f",
-      "title": "Ghanili",
-      "category": "community",
-      "start": "2026-12-29T19:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/ghanili",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/ghanili"
-        }
-      ]
-    },
-    {
-      "id": "e710149f61287e24",
-      "title": "Orchestra men",
-      "category": "community",
-      "start": "2026-12-29T19:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Centre Culturel Menzah 6",
-      "summary": "Community event at Centre Culturel Menzah 6.",
-      "url": "https://teskerti.tn/evenement/orchestra-men",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/orchestra-men"
-        }
-      ]
-    },
-    {
-      "id": "6642407349cc2f67",
-      "title": "Firas Zayoud Live Performance",
-      "category": "arts-culture",
-      "start": "2026-12-29T21:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Bee Hive Club",
-      "summary": "Cultural event at Bee Hive Club.",
-      "url": "https://tunis.events/events/8JQyr3/firas-zayoud-live-performance-bee-hive-club",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/8JQyr3/firas-zayoud-live-performance-bee-hive-club"
-        }
-      ]
-    },
-    {
-      "id": "6eacc2bf27e41011",
-      "title": "Boombastic",
-      "category": "parties",
-      "start": "2026-12-29T21:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Moods Club Gammarth",
-      "summary": "Party at Moods Club Gammarth.",
-      "url": "https://tunis.events/events/8LZVVm/boombastic-moods-club-gammarth",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/8LZVVm/boombastic-moods-club-gammarth"
-        }
-      ]
-    },
-    {
-      "id": "7ebc03e59a910ab9",
-      "title": "This week",
-      "category": "community",
-      "start": "2026-12-29T21:00:00+01:00",
-      "end": "2026-12-29T23:59:59.999000+01:00",
-      "dateOnly": false,
-      "location": "Les Dunes",
-      "summary": "Community event at Les Dunes.",
-      "url": "https://tunis.events/events/8pgEV3/this-week-les-dunes",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/8pgEV3/this-week-les-dunes"
-        }
-      ]
-    },
-    {
       "id": "da68b0c477b93a0d",
       "title": "Programme de la semaine",
       "category": "community",
       "start": "2026-12-29T21:00:00+01:00",
-      "end": "2026-12-29T23:59:59.999000+01:00",
+      "end": "2027-01-02T23:59:59.999000+01:00",
       "dateOnly": false,
       "location": "AÏNA",
       "summary": "Community event at AÏNA.",
@@ -842,7 +645,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -852,26 +655,26 @@
       ]
     },
     {
-      "id": "38a99494257d6475",
-      "title": "Programme de la semaine",
+      "id": "b3270116a3d69a51",
+      "title": "Zyoland",
       "category": "community",
-      "start": "2026-12-29T22:00:00+01:00",
-      "end": "2026-12-29T23:59:59.999000+01:00",
+      "start": "2026-12-30T10:00:00+01:00",
+      "end": "2026-12-30T23:59:59.999000+01:00",
       "dateOnly": false,
-      "location": "Le Muret",
-      "summary": "Community event at Le Muret.",
-      "url": "https://tunis.events/events/3O6ENm/programme-de-la-semaine-le-muret",
+      "location": "Grafiflow V7JH+6J7",
+      "summary": "Community event at Grafiflow V7JH+6J7.",
+      "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7",
       "sourceId": "tunis-events",
       "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/3O6ENm/programme-de-la-semaine-le-muret"
+          "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7"
         }
       ]
     },
@@ -890,12 +693,60 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/sahbek-rajel-3-le-3012"
+        }
+      ]
+    },
+    {
+      "id": "4bde3d56a1a8e0cc",
+      "title": "This week at MOLO",
+      "category": "community",
+      "start": "2026-12-30T18:00:00+01:00",
+      "end": "2026-12-30T23:59:59.999000+01:00",
+      "dateOnly": false,
+      "location": "MOLO",
+      "summary": "Community event at MOLO.",
+      "url": "https://tunis.events/events/8vQV43/this-week-at-molo-molo",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/8vQV43/this-week-at-molo-molo"
+        }
+      ]
+    },
+    {
+      "id": "a6bd156a34c60e96",
+      "title": "Noubet Lemhayer with Ala Trabelsi",
+      "category": "parties",
+      "start": "2026-12-30T19:00:00+01:00",
+      "end": "2026-12-31T04:00:00+01:00",
+      "dateOnly": false,
+      "location": "Ora Club - Complexe Le Relais",
+      "summary": "Party at Ora Club - Complexe Le Relais.",
+      "url": "https://tunis.events/events/kMO2X3/noubet-lemhayer-with-ala-trabelsi-ora-club-complexe-le-relais",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/kMO2X3/noubet-lemhayer-with-ala-trabelsi-ora-club-complexe-le-relais"
         }
       ]
     },
@@ -914,7 +765,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -942,7 +793,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -966,7 +817,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -990,7 +841,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1004,7 +855,7 @@
       "title": "Jolene Idol Karaoke",
       "category": "community",
       "start": "2026-12-30T21:00:00+01:00",
-      "end": "2026-12-30T21:00:00+01:00",
+      "end": null,
       "dateOnly": false,
       "location": "Jolene",
       "summary": "Community event at Jolene.",
@@ -1014,12 +865,108 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/3AGLYk/jolene-idol-karaoke-jolene"
+        }
+      ]
+    },
+    {
+      "id": "a09b91bba577a250",
+      "title": "This week",
+      "category": "community",
+      "start": "2026-12-30T21:00:00+01:00",
+      "end": "2026-12-30T23:59:59.999000+01:00",
+      "dateOnly": false,
+      "location": "Les Dunes",
+      "summary": "Community event at Les Dunes.",
+      "url": "https://tunis.events/events/8pgEV3/this-week-les-dunes",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/8pgEV3/this-week-les-dunes"
+        }
+      ]
+    },
+    {
+      "id": "b831e8d7bcc5eb9b",
+      "title": "فوازير",
+      "category": "community",
+      "start": "2026-12-30T21:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Bee Hive Club",
+      "summary": "Community event at Bee Hive Club.",
+      "url": "https://tunis.events/events/304NK3/%D9%81%D9%88%D8%A7%D8%B2%D9%8A%D8%B1-bee-hive-club",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/304NK3/%D9%81%D9%88%D8%A7%D8%B2%D9%8A%D8%B1-bee-hive-club"
+        }
+      ]
+    },
+    {
+      "id": "536d43852d480675",
+      "title": "JUST CUE – INDOOR EDITION",
+      "category": "community",
+      "start": "2026-12-30T21:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "THE ROOF GAMMARTH",
+      "summary": "Community event at THE ROOF GAMMARTH.",
+      "url": "https://tunis.events/events/k6Kw4m/just-cue-indoor-edition-the-roof-gammarth",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/k6Kw4m/just-cue-indoor-edition-the-roof-gammarth"
+        }
+      ]
+    },
+    {
+      "id": "c73816de2a5804c5",
+      "title": "Programme de la semaine",
+      "category": "community",
+      "start": "2026-12-30T21:00:00+01:00",
+      "end": "2026-12-30T23:59:59.999000+01:00",
+      "dateOnly": false,
+      "location": "AÏNA",
+      "summary": "Community event at AÏNA.",
+      "url": "https://tunis.events/events/mZJgWm/programme-de-la-semaine-aina",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/mZJgWm/programme-de-la-semaine-aina"
         }
       ]
     },
@@ -1038,7 +985,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1062,7 +1009,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1086,12 +1033,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_mwlr03/reveillon-2027-mortadha-ftiti-al-disco-al-arabi-ora-club-la-marsa"
+        }
+      ]
+    },
+    {
+      "id": "ebdb34a427a777c9",
+      "title": "FIRAS ZAYOUD, SPIRO & HAMROUNI RÉVEILLON 2k27",
+      "category": "community",
+      "start": "2026-12-31T20:00:00+01:00",
+      "end": "2027-01-01T04:00:00+01:00",
+      "dateOnly": false,
+      "location": "Trinidad Club",
+      "summary": "Community event at Trinidad Club.",
+      "url": "https://tunis.events/events/ext_k454Jm/firas-zayoud-spiro-hamrouni-reveillon-2k27-trinidad-club",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_k454Jm/firas-zayoud-spiro-hamrouni-reveillon-2k27-trinidad-club"
         }
       ]
     },
@@ -1135,7 +1106,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1159,7 +1130,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1183,7 +1154,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1207,7 +1178,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1231,7 +1202,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1255,7 +1226,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1279,7 +1250,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1307,7 +1278,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1331,7 +1302,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1355,7 +1326,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1479,7 +1450,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1503,7 +1474,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1527,7 +1498,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1551,7 +1522,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1575,12 +1546,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_3GQq9k/mahrajanet-aina"
+        }
+      ]
+    },
+    {
+      "id": "21f476d0290a3146",
+      "title": "New Year Party 2027",
+      "category": "parties",
+      "start": "2026-12-31T22:00:00+01:00",
+      "end": "2027-01-01T05:00:00+01:00",
+      "dateOnly": false,
+      "location": "Regency Tunis Medina Hotels & Resorts",
+      "summary": "Party at Regency Tunis Medina Hotels & Resorts.",
+      "url": "https://tunis.events/events/ext_8JKVPk/new-year-party-2027-regency-tunis-medina-hotels-resorts",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_8JKVPk/new-year-party-2027-regency-tunis-medina-hotels-resorts"
         }
       ]
     },
@@ -1599,7 +1594,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1623,12 +1618,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0101"
+        }
+      ]
+    },
+    {
+      "id": "2dbb1c2c11abcb74",
+      "title": "Concert du Nouvel An",
+      "category": "live-music",
+      "start": "2027-01-01T17:00:00+01:00",
+      "end": "2027-01-01T19:00:00+01:00",
+      "dateOnly": false,
+      "location": "Théâtre municipal de Tunis, avenue Habib Bourguiba, Tunis",
+      "summary": "Live music at Théâtre municipal de Tunis, avenue Habib Bourguiba, Tunis.",
+      "url": "https://joinmeeps.com/fr/event/concert-du-nouvel-an-cnjdnasp",
+      "sourceId": "meeps",
+      "sourceName": "Meeps · Tunis agenda",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Meeps · Tunis agenda",
+          "url": "https://joinmeeps.com/fr/event/concert-du-nouvel-an-cnjdnasp"
         }
       ]
     },
@@ -1647,7 +1666,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1671,12 +1690,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/concert-du-nouvel-an-orchestre-symphonique-tunisien-d8pbzkkd"
+        }
+      ]
+    },
+    {
+      "id": "6321a9a397deeb05",
+      "title": "Orchestre symphonique",
+      "category": "live-music",
+      "start": "2027-01-01T17:30:00+01:00",
+      "end": "2027-01-01T19:00:00+01:00",
+      "dateOnly": false,
+      "location": "Grande Salle de l'Opéra, Cité de la Culture Chedly Klibi, Tunis",
+      "summary": "Live music at Grande Salle de l'Opéra, Cité de la Culture Chedly Klibi, Tunis.",
+      "url": "https://joinmeeps.com/fr/event/orchestre-symphonique-r473fb6z",
+      "sourceId": "meeps",
+      "sourceName": "Meeps · Tunis agenda",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Meeps · Tunis agenda",
+          "url": "https://joinmeeps.com/fr/event/orchestre-symphonique-r473fb6z"
         }
       ]
     },
@@ -1695,7 +1738,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1719,7 +1762,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1743,12 +1786,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "AIO Events · public listings",
           "url": "https://aio.events/e/raad-games-chaque-samedi-parc-sidi-dhrif"
+        }
+      ]
+    },
+    {
+      "id": "1fb6c42434c20260",
+      "title": "Sahbek rajlek 3 02/01",
+      "category": "cinema",
+      "start": "2027-01-02T14:30:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Ciné Alhambra Zéphyr",
+      "summary": "Film screening at Ciné Alhambra Zéphyr.",
+      "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0201",
+      "sourceId": "teskerti",
+      "sourceName": "Teskerti · tickets & screenings",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Teskerti · tickets & screenings",
+          "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0201"
         }
       ]
     },
@@ -1767,7 +1834,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1791,12 +1858,84 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/mqErAm/alianza-live-band-the-roof-gammarth"
+        }
+      ]
+    },
+    {
+      "id": "8419f7b68785c4fc",
+      "title": "Rana Zarrouk at Jolene",
+      "category": "arts-culture",
+      "start": "2027-01-02T21:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Jolene",
+      "summary": "Cultural event at Jolene.",
+      "url": "https://tunis.events/events/kQxR28/rana-zarrouk-at-jolene-jolene",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/kQxR28/rana-zarrouk-at-jolene-jolene"
+        }
+      ]
+    },
+    {
+      "id": "5b7d8af4309e3bed",
+      "title": "Bandida",
+      "category": "community",
+      "start": "2027-01-02T21:00:00+01:00",
+      "end": "2027-01-03T04:30:00+01:00",
+      "dateOnly": false,
+      "location": "Or Cela",
+      "summary": "Community event at Or Cela.",
+      "url": "https://tunis.events/events/ext_31oJzk/bandida-or-cela",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_31oJzk/bandida-or-cela"
+        }
+      ]
+    },
+    {
+      "id": "f1df2414fe5286dc",
+      "title": "Ton Kiff",
+      "category": "community",
+      "start": "2027-01-02T21:00:00+01:00",
+      "end": "2027-01-03T04:00:00+01:00",
+      "dateOnly": false,
+      "location": "AÏNA",
+      "summary": "Community event at AÏNA.",
+      "url": "https://tunis.events/events/ext_krGglm/ton-kiff-aina",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_krGglm/ton-kiff-aina"
         }
       ]
     },
@@ -1815,12 +1954,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "AIO Events · public listings",
           "url": "https://aio.events/e/raad-games-sunday-run-12-km-lac-2-gratuit"
+        }
+      ]
+    },
+    {
+      "id": "14340f4215df1918",
+      "title": "Sahbek rajlek 3 03/01",
+      "category": "cinema",
+      "start": "2027-01-03T14:30:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Ciné Alhambra Zéphyr",
+      "summary": "Film screening at Ciné Alhambra Zéphyr.",
+      "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0301",
+      "sourceId": "teskerti",
+      "sourceName": "Teskerti · tickets & screenings",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Teskerti · tickets & screenings",
+          "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0301"
         }
       ]
     },
@@ -1839,12 +2002,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/sinfonica-saison-2-special-chansons-francaises"
+        }
+      ]
+    },
+    {
+      "id": "b3d342ee5c263e32",
+      "title": "Sinfonica : spécial chanson française",
+      "category": "arts-culture",
+      "start": "2027-01-03T19:00:00+01:00",
+      "end": "2027-01-03T21:00:00+01:00",
+      "dateOnly": false,
+      "location": "Théâtre municipal de Tunis, 2 rue de Grèce, Tunis",
+      "summary": "Cultural event at Théâtre municipal de Tunis, 2 rue de Grèce, Tunis.",
+      "url": "https://joinmeeps.com/fr/event/sinfonica-special-chanson-francaise-6ffn1v5k",
+      "sourceId": "meeps",
+      "sourceName": "Meeps · Tunis agenda",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Meeps · Tunis agenda",
+          "url": "https://joinmeeps.com/fr/event/sinfonica-special-chanson-francaise-6ffn1v5k"
         }
       ]
     },
@@ -1863,7 +2050,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1891,7 +2078,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1915,7 +2102,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1939,7 +2126,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1963,7 +2150,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1991,7 +2178,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2019,7 +2206,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2043,7 +2230,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2067,7 +2254,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2091,7 +2278,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2101,6 +2288,30 @@
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/3xOPjm/sweaty-yoga-with-nicole-skarpness-sociale"
+        }
+      ]
+    },
+    {
+      "id": "c016a82be4522dbc",
+      "title": "Weld Talyani",
+      "category": "community",
+      "start": "2027-01-14T19:30:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Théâtre municipal de Tunis",
+      "summary": "Community event at Théâtre municipal de Tunis.",
+      "url": "https://teskerti.tn/evenement/weld-talyani",
+      "sourceId": "teskerti",
+      "sourceName": "Teskerti · tickets & screenings",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Teskerti · tickets & screenings",
+          "url": "https://teskerti.tn/evenement/weld-talyani"
         }
       ]
     },
@@ -2119,7 +2330,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2147,7 +2358,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2171,7 +2382,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2199,7 +2410,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2223,7 +2434,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2233,6 +2444,30 @@
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/8L4zO8/sweaty-yoga-with-nicole-skarpness-sociale"
+        }
+      ]
+    },
+    {
+      "id": "516ae6e612f84d56",
+      "title": "Deco Meuble 2027",
+      "category": "community",
+      "start": "2027-01-21T00:00:00+01:00",
+      "end": "2027-01-31T00:00:00+01:00",
+      "dateOnly": true,
+      "location": "Parc des Expositions Sogefoires (Foire de La Charguia), Rue de l'Énergie, La Charguia 1, 2035 Tunis",
+      "summary": "Community event at Parc des Expositions Sogefoires (Foire de La Charguia), Rue de l'Énergie, La Charguia 1, 2035 Tunis.",
+      "url": "https://joinmeeps.com/fr/event/deco-meuble-2027-wg2fz5wv",
+      "sourceId": "meeps",
+      "sourceName": "Meeps · Tunis agenda",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Meeps · Tunis agenda",
+          "url": "https://joinmeeps.com/fr/event/deco-meuble-2027-wg2fz5wv"
         }
       ]
     },
@@ -2251,7 +2486,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2275,7 +2510,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2299,7 +2534,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2323,7 +2558,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2347,7 +2582,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2371,7 +2606,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2395,7 +2630,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2419,7 +2654,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2443,7 +2678,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2467,7 +2702,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2491,7 +2726,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2515,7 +2750,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2539,7 +2774,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2563,7 +2798,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2587,7 +2822,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2611,7 +2846,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2026-12-29T05:34:21.206647+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2635,15 +2870,14 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Multi-stop travel retreat including Tunis and southern Tunisia. Confirm the itinerary with the organizer.",
-      "checkedAt": "2026-12-28T03:42:13.196097+01:00",
+      "checkedAt": "2026-12-30T04:16:28.482101+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "YogaTribes · Tunisia retreats",
           "url": "https://yogamonde.yogatribes.com/fr/tunisie/"
         }
-      ],
-      "stale": true
+      ]
     }
   ]
 }
