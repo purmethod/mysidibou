@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:33:33.092468+01:00",
+  "updatedAt": "2027-01-02T04:07:30.107497+01:00",
   "timezone": "Africa/Tunis",
   "horizonMonths": 12,
   "refreshSchedule": {
@@ -17,12 +17,17 @@
       "name": "Tunis Events · Greater Tunis",
       "url": "https://tunis.events/",
       "kind": "calendar",
-      "status": "ok",
+      "status": "partial",
       "coverage": "Public calendars across Tunis, Sidi Bou Saïd, Carthage, La Marsa and Gammarth",
-      "pagesChecked": 66,
-      "eventsFound": 68,
-      "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "pagesChecked": 90,
+      "eventsFound": 86,
+      "errors": [
+        {
+          "url": "https://tunis.events/",
+          "error": "Collection page/time budget reached"
+        }
+      ],
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -41,7 +46,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -50,18 +55,13 @@
       "name": "Ennejma Ezzahra · CMAM",
       "url": "https://www.cmam.tn/activites/fr.html",
       "kind": "organizer",
-      "status": "error",
+      "status": "ok",
       "coverage": "Official programme; past editions are excluded and missing times stay unconfirmed",
       "pagesChecked": 1,
       "eventsFound": 0,
-      "errors": [
-        {
-          "url": "https://www.cmam.tn/activites/fr.html",
-          "error": "<urlopen error [Errno -3] Temporary failure in name resolution>"
-        }
-      ],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "rootSuccess": false,
+      "errors": [],
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "rootSuccess": true,
       "cancelledUrls": []
     },
     {
@@ -71,10 +71,10 @@
       "kind": "calendar",
       "status": "ok",
       "coverage": "Teskerti · tickets & screenings · published dates",
-      "pagesChecked": 11,
-      "eventsFound": 30,
+      "pagesChecked": 9,
+      "eventsFound": 28,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -97,7 +97,7 @@
           "error": "HTTP Error 404: Not Found"
         }
       ],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -106,17 +106,12 @@
       "name": "Meeps · Tunis agenda",
       "url": "https://joinmeeps.com/fr/playlist/quoi-faire-a-tunis-e00w0dzv",
       "kind": "calendar",
-      "status": "partial",
+      "status": "ok",
       "coverage": "Meeps · Tunis agenda · published dates",
-      "pagesChecked": 33,
-      "eventsFound": 14,
-      "errors": [
-        {
-          "url": "https://joinmeeps.com/fr/event/senhamza-chkoun-nta-4vhbnzqr.ics",
-          "error": "HTTP Error 502: Bad Gateway"
-        }
-      ],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "pagesChecked": 27,
+      "eventsFound": 11,
+      "errors": [],
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -130,7 +125,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -144,7 +139,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -163,7 +158,7 @@
           "error": "HTTP Error 403: Forbidden"
         }
       ],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -177,7 +172,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -204,7 +199,7 @@
           "error": "Collection page/time budget reached"
         }
       ],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -218,7 +213,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -232,7 +227,7 @@
       "pagesChecked": 1,
       "eventsFound": 1,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -251,7 +246,7 @@
           "error": "Redirect outside configured source"
         }
       ],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": false,
       "cancelledUrls": []
     },
@@ -265,7 +260,7 @@
       "pagesChecked": 1,
       "eventsFound": 4,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -279,7 +274,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     },
@@ -293,7 +288,7 @@
       "pagesChecked": 1,
       "eventsFound": 0,
       "errors": [],
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "rootSuccess": true,
       "cancelledUrls": []
     }
@@ -314,7 +309,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -338,7 +333,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -362,7 +357,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -386,7 +381,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -410,7 +405,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -434,7 +429,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -458,7 +453,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -482,7 +477,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -506,7 +501,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -516,195 +511,26 @@
       ]
     },
     {
-      "id": "c011fc45fcd0bb9e",
-      "title": "Mahrajanet – Réveillon du Nouvel An",
-      "category": "arts-culture",
-      "start": "2026-12-31T22:00:00+01:00",
-      "end": "2027-01-01T03:30:00+01:00",
-      "dateOnly": false,
-      "location": "AÏNA, W7CQ+4W5, Gammarth, Tunisie",
-      "summary": "Cultural event at AÏNA, W7CQ+4W5, Gammarth, Tunisie.",
-      "url": "https://joinmeeps.com/fr/event/mahrajanet-reveillon-du-nouvel-an-aqgswmzc",
-      "sourceId": "meeps",
-      "sourceName": "Meeps · Tunis agenda",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2026-12-31T04:27:35.869560+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Meeps · Tunis agenda",
-          "url": "https://joinmeeps.com/fr/event/mahrajanet-reveillon-du-nouvel-an-aqgswmzc"
-        }
-      ],
-      "stale": true
-    },
-    {
-      "id": "3f37b19fee698113",
-      "title": "Sahbek rajlek 3 01/01",
-      "category": "cinema",
-      "start": "2027-01-01T15:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0101",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0101"
-        }
-      ]
-    },
-    {
-      "id": "2dbb1c2c11abcb74",
-      "title": "Concert du Nouvel An",
-      "category": "live-music",
-      "start": "2027-01-01T17:00:00+01:00",
-      "end": "2027-01-01T19:00:00+01:00",
-      "dateOnly": false,
-      "location": "Théâtre municipal de Tunis, avenue Habib Bourguiba, Tunis",
-      "summary": "Live music at Théâtre municipal de Tunis, avenue Habib Bourguiba, Tunis.",
-      "url": "https://joinmeeps.com/fr/event/concert-du-nouvel-an-cnjdnasp",
-      "sourceId": "meeps",
-      "sourceName": "Meeps · Tunis agenda",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Meeps · Tunis agenda",
-          "url": "https://joinmeeps.com/fr/event/concert-du-nouvel-an-cnjdnasp"
-        }
-      ]
-    },
-    {
-      "id": "92bfadab3381bef3",
-      "title": "Concert du Nouvel An",
-      "category": "arts-culture",
-      "start": "2027-01-01T17:30:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Grande salle de l'Opéra, Théâtre de l'Opéra de Tunis",
-      "summary": "Cultural event at Grande salle de l'Opéra, Théâtre de l'Opéra de Tunis.",
-      "url": "https://tunis.events/events/mwJrXk/concert-du-nouvel-an-grande-salle-de-lopera-theatre-de-lopera-de-tunis",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/mwJrXk/concert-du-nouvel-an-grande-salle-de-lopera-theatre-de-lopera-de-tunis"
-        }
-      ]
-    },
-    {
-      "id": "8792fdd66f79c14c",
-      "title": "Concert du Nouvel An – Orchestre symphonique tunisien",
-      "category": "live-music",
-      "start": "2027-01-01T17:30:00+01:00",
-      "end": "2027-01-01T19:30:00+01:00",
-      "dateOnly": false,
-      "location": "Cité de la Culture, avenue Mohamed V, Tunis, Tunisie",
-      "summary": "Live music at Cité de la Culture, avenue Mohamed V, Tunis, Tunisie.",
-      "url": "https://joinmeeps.com/fr/event/concert-du-nouvel-an-orchestre-symphonique-tunisien-d8pbzkkd",
-      "sourceId": "meeps",
-      "sourceName": "Meeps · Tunis agenda",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Meeps · Tunis agenda",
-          "url": "https://joinmeeps.com/fr/event/concert-du-nouvel-an-orchestre-symphonique-tunisien-d8pbzkkd"
-        }
-      ]
-    },
-    {
-      "id": "6321a9a397deeb05",
-      "title": "Orchestre symphonique",
-      "category": "live-music",
-      "start": "2027-01-01T17:30:00+01:00",
-      "end": "2027-01-01T19:00:00+01:00",
-      "dateOnly": false,
-      "location": "Grande Salle de l'Opéra, Cité de la Culture Chedly Klibi, Tunis",
-      "summary": "Live music at Grande Salle de l'Opéra, Cité de la Culture Chedly Klibi, Tunis.",
-      "url": "https://joinmeeps.com/fr/event/orchestre-symphonique-r473fb6z",
-      "sourceId": "meeps",
-      "sourceName": "Meeps · Tunis agenda",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Meeps · Tunis agenda",
-          "url": "https://joinmeeps.com/fr/event/orchestre-symphonique-r473fb6z"
-        }
-      ]
-    },
-    {
-      "id": "87ee322718c8616e",
-      "title": "This week at MOLO",
+      "id": "fe0ef2b85b7ab26f",
+      "title": "Imed Aziz & Hishek Bishek Show",
       "category": "community",
-      "start": "2027-01-01T18:00:00+01:00",
-      "end": "2027-01-01T23:59:59.999000+01:00",
+      "start": "2027-01-01T10:00:00+01:00",
+      "end": "2027-01-02T07:00:00+01:00",
       "dateOnly": false,
-      "location": "MOLO",
-      "summary": "Community event at MOLO.",
-      "url": "https://tunis.events/events/8vQV43/this-week-at-molo-molo",
+      "location": "Hôtel Acqua Viva Gammarth",
+      "summary": "Community event at Hôtel Acqua Viva Gammarth.",
+      "url": "https://tunis.events/events/ext_mqGZl8/imed-aziz-hishek-bishek-show-hotel-acqua-viva-gammarth",
       "sourceId": "tunis-events",
       "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/8vQV43/this-week-at-molo-molo"
-        }
-      ]
-    },
-    {
-      "id": "8d61508106d10c55",
-      "title": "Hadoota le 01/01",
-      "category": "cinema",
-      "start": "2027-01-01T18:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Ciné Alhambra Zéphyr",
-      "summary": "Film screening at Ciné Alhambra Zéphyr.",
-      "url": "https://teskerti.tn/evenement/hadoota-le-0101",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Teskerti · tickets & screenings",
-          "url": "https://teskerti.tn/evenement/hadoota-le-0101"
+          "url": "https://tunis.events/events/ext_mqGZl8/imed-aziz-hishek-bishek-show-hotel-acqua-viva-gammarth"
         }
       ]
     },
@@ -730,53 +556,30 @@
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/krXjX3/al-disco-al-arabi-vip-ora-club"
         }
-      ]
+      ],
+      "stale": true
     },
     {
-      "id": "9cc1a14e35380e25",
-      "title": "Alf Lila W Lila with Mahdi Baccouch",
-      "category": "arts-culture",
-      "start": "2027-01-01T21:00:00+01:00",
-      "end": null,
+      "id": "b369ef8a511499ea",
+      "title": "Mahdi baccouche & Alef lila",
+      "category": "community",
+      "start": "2027-01-01T20:00:00+01:00",
+      "end": "2027-01-02T05:00:00+01:00",
       "dateOnly": false,
       "location": "The Roof",
-      "summary": "Cultural event at The Roof.",
-      "url": "https://tunis.events/events/mnMq2k/alf-lila-w-lila-with-mahdi-baccouch-the-roof",
+      "summary": "Community event at The Roof.",
+      "url": "https://tunis.events/events/ext_3j42Ak/mahdi-baccouche-alef-lila-the-roof",
       "sourceId": "tunis-events",
       "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/mnMq2k/alf-lila-w-lila-with-mahdi-baccouch-the-roof"
-        }
-      ]
-    },
-    {
-      "id": "6e511fd3887adcdf",
-      "title": "Jolene Idol Karaoke",
-      "category": "community",
-      "start": "2027-01-01T21:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Jolene",
-      "summary": "Community event at Jolene.",
-      "url": "https://tunis.events/events/kXy6Lm/jolene-idol-karaoke-jolene",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/kXy6Lm/jolene-idol-karaoke-jolene"
+          "url": "https://tunis.events/events/ext_3j42Ak/mahdi-baccouche-alef-lila-the-roof"
         }
       ]
     },
@@ -795,12 +598,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/mnMOgk/zyoland-grafiflow-v7jh6j7"
+        }
+      ]
+    },
+    {
+      "id": "4f35b4153ae77c81",
+      "title": "KASO en SHOWCASE ️",
+      "category": "community",
+      "start": "2027-01-02T10:00:00+01:00",
+      "end": "2027-01-03T07:00:00+01:00",
+      "dateOnly": false,
+      "location": "Hôtel Acqua Viva Gammarth",
+      "summary": "Community event at Hôtel Acqua Viva Gammarth.",
+      "url": "https://tunis.events/events/ext_3Dp2b3/kaso-en-showcase-hotel-acqua-viva-gammarth",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_3Dp2b3/kaso-en-showcase-hotel-acqua-viva-gammarth"
         }
       ]
     },
@@ -819,7 +646,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -843,7 +670,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -867,12 +694,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/8JQyo3/vision-board-workshop-nour-creative-studio"
+        }
+      ]
+    },
+    {
+      "id": "8f2ba0ecccfed061",
+      "title": "This week at MOLO",
+      "category": "community",
+      "start": "2027-01-02T18:00:00+01:00",
+      "end": "2027-01-02T23:59:59.999000+01:00",
+      "dateOnly": false,
+      "location": "MOLO",
+      "summary": "Community event at MOLO.",
+      "url": "https://tunis.events/events/8vQV43/this-week-at-molo-molo",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/8vQV43/this-week-at-molo-molo"
         }
       ]
     },
@@ -891,12 +742,108 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/372Eqm/el-carnaval-ora-club-complexe-le-relais"
+        }
+      ]
+    },
+    {
+      "id": "b6fe31a74d4a3c75",
+      "title": "Wathik",
+      "category": "community",
+      "start": "2027-01-02T20:00:00+01:00",
+      "end": "2027-01-03T01:00:00+01:00",
+      "dateOnly": false,
+      "location": "Radisson Blu Hotel & Convention Center, Tunis",
+      "summary": "Community event at Radisson Blu Hotel & Convention Center, Tunis.",
+      "url": "https://tunis.events/events/ext_kMYBKk/wathik-radisson-blu-hotel-convention-center-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_kMYBKk/wathik-radisson-blu-hotel-convention-center-tunis"
+        }
+      ]
+    },
+    {
+      "id": "205f464ddd4f9a22",
+      "title": "Alianza",
+      "category": "community",
+      "start": "2027-01-02T20:00:00+01:00",
+      "end": "2027-01-03T05:00:00+01:00",
+      "dateOnly": false,
+      "location": "The Roof",
+      "summary": "Community event at The Roof.",
+      "url": "https://tunis.events/events/ext_8KzZ03/alianza-the-roof",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_8KzZ03/alianza-the-roof"
+        }
+      ]
+    },
+    {
+      "id": "a9420cc6d3cc35bc",
+      "title": "Belhassen Ichi Ichi \" El Carnaval \" & DJ ADEL JEBNOUNI",
+      "category": "parties",
+      "start": "2027-01-02T20:00:00+01:00",
+      "end": "2027-01-03T04:00:00+01:00",
+      "dateOnly": false,
+      "location": "GOLDEN CARTHAGE TUNIS",
+      "summary": "Party at GOLDEN CARTHAGE TUNIS.",
+      "url": "https://tunis.events/events/ext_8LWE63/belhassen-ichi-ichi-el-carnaval-dj-adel-jebnouni-golden-carthage-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_8LWE63/belhassen-ichi-ichi-el-carnaval-dj-adel-jebnouni-golden-carthage-tunis"
+        }
+      ]
+    },
+    {
+      "id": "5ff59117fd231116",
+      "title": "Alianza Live Band",
+      "category": "live-music",
+      "start": "2027-01-02T21:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "THE ROOF Gammarth",
+      "summary": "Live music at THE ROOF Gammarth.",
+      "url": "https://tunis.events/events/mqErAm/alianza-live-band-the-roof-gammarth",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/mqErAm/alianza-live-band-the-roof-gammarth"
         }
       ]
     },
@@ -915,12 +862,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/mZJgWm/programme-de-la-semaine-aina"
+        }
+      ]
+    },
+    {
+      "id": "8419f7b68785c4fc",
+      "title": "Rana Zarrouk at Jolene",
+      "category": "arts-culture",
+      "start": "2027-01-02T21:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Jolene",
+      "summary": "Cultural event at Jolene.",
+      "url": "https://tunis.events/events/kQxR28/rana-zarrouk-at-jolene-jolene",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/kQxR28/rana-zarrouk-at-jolene-jolene"
         }
       ]
     },
@@ -939,7 +910,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -963,7 +934,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -973,50 +944,26 @@
       ]
     },
     {
-      "id": "5ff59117fd231116",
-      "title": "Alianza Live Band",
-      "category": "live-music",
+      "id": "2ae2ed7569d945a7",
+      "title": "Alf Lila W Lila",
+      "category": "parties",
       "start": "2027-01-02T21:00:00+01:00",
       "end": null,
       "dateOnly": false,
-      "location": "THE ROOF Gammarth",
-      "summary": "Live music at THE ROOF Gammarth.",
-      "url": "https://tunis.events/events/mqErAm/alianza-live-band-the-roof-gammarth",
+      "location": "Moods Club Gammarth",
+      "summary": "Party at Moods Club Gammarth.",
+      "url": "https://tunis.events/events/kYqyNk/alf-lila-w-lila-moods-club-gammarth",
       "sourceId": "tunis-events",
       "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/mqErAm/alianza-live-band-the-roof-gammarth"
-        }
-      ]
-    },
-    {
-      "id": "8419f7b68785c4fc",
-      "title": "Rana Zarrouk at Jolene",
-      "category": "arts-culture",
-      "start": "2027-01-02T21:00:00+01:00",
-      "end": null,
-      "dateOnly": false,
-      "location": "Jolene",
-      "summary": "Cultural event at Jolene.",
-      "url": "https://tunis.events/events/kQxR28/rana-zarrouk-at-jolene-jolene",
-      "sourceId": "tunis-events",
-      "sourceName": "Tunis Events · Greater Tunis",
-      "sourceKind": "calendar",
-      "schedule": null,
-      "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
-      "personallyTested": false,
-      "sources": [
-        {
-          "name": "Tunis Events · Greater Tunis",
-          "url": "https://tunis.events/events/kQxR28/rana-zarrouk-at-jolene-jolene"
+          "url": "https://tunis.events/events/kYqyNk/alf-lila-w-lila-moods-club-gammarth"
         }
       ]
     },
@@ -1035,7 +982,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1059,12 +1006,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/ext_krGglm/ton-kiff-aina"
+        }
+      ]
+    },
+    {
+      "id": "85f1f01d6ae8e4e2",
+      "title": "Aziz Ghazouani Dj Set",
+      "category": "parties",
+      "start": "2027-01-02T22:00:00+01:00",
+      "end": "2027-01-03T11:00:00+01:00",
+      "dateOnly": false,
+      "location": "Institut français de Tunisie",
+      "summary": "Party at Institut français de Tunisie.",
+      "url": "https://tunis.events/events/ext_kWB5A8/aziz-ghazouani-dj-set-institut-francais-de-tunisie",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_kWB5A8/aziz-ghazouani-dj-set-institut-francais-de-tunisie"
         }
       ]
     },
@@ -1083,12 +1054,60 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "AIO Events · public listings",
           "url": "https://aio.events/e/raad-games-sunday-run-12-km-lac-2-gratuit"
+        }
+      ]
+    },
+    {
+      "id": "2c887a468a56bb61",
+      "title": "Hishek Bishek Show By DJ Alvez",
+      "category": "parties",
+      "start": "2027-01-03T10:00:00+01:00",
+      "end": "2027-01-04T07:00:00+01:00",
+      "dateOnly": false,
+      "location": "Hôtel Acqua Viva Gammarth",
+      "summary": "Party at Hôtel Acqua Viva Gammarth.",
+      "url": "https://tunis.events/events/ext_31odZk/hishek-bishek-show-by-dj-alvez-hotel-acqua-viva-gammarth",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_31odZk/hishek-bishek-show-by-dj-alvez-hotel-acqua-viva-gammarth"
+        }
+      ]
+    },
+    {
+      "id": "b28459154f8638f2",
+      "title": "Barbecue & Chill",
+      "category": "community",
+      "start": "2027-01-03T12:00:00+01:00",
+      "end": "2027-01-04T08:00:00+01:00",
+      "dateOnly": false,
+      "location": "Institut français de Tunisie",
+      "summary": "Community event at Institut français de Tunisie.",
+      "url": "https://tunis.events/events/ext_mEgXa8/barbecue-chill-institut-francais-de-tunisie",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_mEgXa8/barbecue-chill-institut-francais-de-tunisie"
         }
       ]
     },
@@ -1107,7 +1126,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1131,7 +1150,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1155,12 +1174,60 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/sinfonica-special-chanson-francaise-6ffn1v5k"
+        }
+      ]
+    },
+    {
+      "id": "b045ebe3b3c71cf5",
+      "title": "Métro Raï",
+      "category": "community",
+      "start": "2027-01-03T20:00:00+01:00",
+      "end": "2027-01-04T00:00:00+01:00",
+      "dateOnly": false,
+      "location": "Brasserie Cycliste",
+      "summary": "Community event at Brasserie Cycliste.",
+      "url": "https://tunis.events/events/3NX4Rk/metro-rai-brasserie-cycliste",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/3NX4Rk/metro-rai-brasserie-cycliste"
+        }
+      ]
+    },
+    {
+      "id": "bfb5d00650676aee",
+      "title": "Fahmi Riahi Live",
+      "category": "community",
+      "start": "2027-01-03T20:00:00+01:00",
+      "end": "2027-01-04T04:00:00+01:00",
+      "dateOnly": false,
+      "location": "GOLDEN CARTHAGE TUNIS",
+      "summary": "Community event at GOLDEN CARTHAGE TUNIS.",
+      "url": "https://tunis.events/events/ext_krGEzm/fahmi-riahi-live-golden-carthage-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_krGEzm/fahmi-riahi-live-golden-carthage-tunis"
         }
       ]
     },
@@ -1179,12 +1246,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/sahbek-rajlek-3-0401"
+        }
+      ]
+    },
+    {
+      "id": "9b540fac3f3a159c",
+      "title": "Jazz & Chess",
+      "category": "community",
+      "start": "2027-01-04T18:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "El Firma",
+      "summary": "Community event at El Firma.",
+      "url": "https://tunis.events/events/kVQBA8/jazz-chess-el-firma",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/kVQBA8/jazz-chess-el-firma"
         }
       ]
     },
@@ -1203,7 +1294,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1231,7 +1322,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1255,7 +1346,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1279,7 +1370,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1303,7 +1394,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1327,12 +1418,36 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "El Teatro · official programme",
           "url": "https://www.billetterie.elteatrotunis.com/fr/programme/entre_deux_empreintes_"
+        }
+      ]
+    },
+    {
+      "id": "b3b0aab5c2e68842",
+      "title": "Bandida",
+      "category": "community",
+      "start": "2027-01-08T09:00:00+01:00",
+      "end": "2027-01-09T04:00:00+01:00",
+      "dateOnly": false,
+      "location": "Retrowave Club",
+      "summary": "Community event at Retrowave Club.",
+      "url": "https://tunis.events/events/ext_3zMPdm/bandida-retrowave-club",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_3zMPdm/bandida-retrowave-club"
         }
       ]
     },
@@ -1351,7 +1466,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1379,7 +1494,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1403,7 +1518,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1431,7 +1546,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1455,12 +1570,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Guichet · shows & events",
           "url": "https://guichet.tn/fr/event/3500/cine-club-artea-soiree-inaugurale"
+        }
+      ]
+    },
+    {
+      "id": "4b516848d3b71231",
+      "title": "HaHa Comedy",
+      "category": "arts-culture",
+      "start": "2027-01-09T19:00:00+01:00",
+      "end": "2027-01-09T20:30:00+01:00",
+      "dateOnly": false,
+      "location": "Espace \"Gamra\"",
+      "summary": "Cultural event at Espace \"Gamra\".",
+      "url": "https://tunis.events/events/304oK3/haha-comedy-espace-gamra",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/304oK3/haha-comedy-espace-gamra"
         }
       ]
     },
@@ -1479,7 +1618,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1493,7 +1632,7 @@
       "title": "Haraka",
       "category": "community",
       "start": "2027-01-10T21:00:00+01:00",
-      "end": "2027-01-10T21:00:00+01:00",
+      "end": null,
       "dateOnly": false,
       "location": "Retro Wave Club",
       "summary": "Community event at Retro Wave Club.",
@@ -1503,7 +1642,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1527,7 +1666,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1551,7 +1690,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1567,21 +1706,25 @@
     {
       "id": "c016a82be4522dbc",
       "title": "Weld Talyani",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2027-01-14T19:30:00+01:00",
-      "end": null,
+      "end": "2027-01-14T21:30:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/weld-talyani",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_85NJLk/weld-talyani-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_85NJLk/weld-talyani-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/weld-talyani"
@@ -1603,7 +1746,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1613,6 +1756,30 @@
         {
           "name": "Tunis Events · Greater Tunis",
           "url": "https://tunis.events/events/3Pwb7m/dreamwalker-workshop-with-salma-necib-sociale"
+        }
+      ]
+    },
+    {
+      "id": "8a098d13ad6b0e58",
+      "title": "SUKOUN RESET & FLOW",
+      "category": "community",
+      "start": "2027-01-15T18:00:00+01:00",
+      "end": "2027-01-15T22:00:00+01:00",
+      "dateOnly": false,
+      "location": "The Residence Tunis",
+      "summary": "Community event at The Residence Tunis.",
+      "url": "https://tunis.events/events/ext_3A0Qom/sukoun-reset-flow-the-residence-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_3A0Qom/sukoun-reset-flow-the-residence-tunis"
         }
       ]
     },
@@ -1631,7 +1798,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1655,7 +1822,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1683,7 +1850,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1707,7 +1874,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1735,7 +1902,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1759,7 +1926,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1783,7 +1950,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1807,7 +1974,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1831,7 +1998,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1843,21 +2010,25 @@
     {
       "id": "39f87642a91f8129",
       "title": "yalla tounes tghani",
-      "category": "community",
+      "category": "arts-culture",
       "start": "2027-01-22T19:30:00+01:00",
-      "end": null,
+      "end": "2027-01-22T21:30:00+01:00",
       "dateOnly": false,
       "location": "Théâtre municipal de Tunis",
-      "summary": "Community event at Théâtre municipal de Tunis.",
-      "url": "https://teskerti.tn/evenement/yalla-tounes-tghani",
-      "sourceId": "teskerti",
-      "sourceName": "Teskerti · tickets & screenings",
+      "summary": "Cultural event at Théâtre municipal de Tunis.",
+      "url": "https://tunis.events/events/ext_mqGZ18/yalla-tounes-tghani-theatre-municipal-de-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_mqGZ18/yalla-tounes-tghani-theatre-municipal-de-tunis"
+        },
         {
           "name": "Teskerti · tickets & screenings",
           "url": "https://teskerti.tn/evenement/yalla-tounes-tghani"
@@ -1879,7 +2050,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1903,7 +2074,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1927,12 +2098,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/zied-gharsa-theatre-municipal-4pjpps3c"
+        }
+      ]
+    },
+    {
+      "id": "3471a525f0418f40",
+      "title": "Crème de la Crème — Chapitre II",
+      "category": "arts-culture",
+      "start": "2027-01-23T21:00:00+01:00",
+      "end": null,
+      "dateOnly": false,
+      "location": "Hôtel Golden Carthage",
+      "summary": "Cultural event at Hôtel Golden Carthage.",
+      "url": "https://tunis.events/events/kl21q3/creme-de-la-creme-chapitre-ii-hotel-golden-carthage",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/kl21q3/creme-de-la-creme-chapitre-ii-hotel-golden-carthage"
         }
       ]
     },
@@ -1951,7 +2146,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1975,7 +2170,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -1999,12 +2194,36 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
           "name": "Meeps · Tunis agenda",
           "url": "https://joinmeeps.com/fr/event/groovexperience-30e-edition-bms043fe"
+        }
+      ]
+    },
+    {
+      "id": "746876e1dbcdfbea",
+      "title": "CRÈME DE LA CRÈME CHAPITRE II",
+      "category": "community",
+      "start": "2027-01-23T22:00:00+01:00",
+      "end": "2027-01-24T04:00:00+01:00",
+      "dateOnly": false,
+      "location": "GOLDEN CARTHAGE TUNIS",
+      "summary": "Community event at GOLDEN CARTHAGE TUNIS.",
+      "url": "https://tunis.events/events/ext_8pjqdm/creme-de-la-creme-chapitre-ii-golden-carthage-tunis",
+      "sourceId": "tunis-events",
+      "sourceName": "Tunis Events · Greater Tunis",
+      "sourceKind": "calendar",
+      "schedule": null,
+      "note": null,
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
+      "personallyTested": false,
+      "sources": [
+        {
+          "name": "Tunis Events · Greater Tunis",
+          "url": "https://tunis.events/events/ext_8pjqdm/creme-de-la-creme-chapitre-ii-golden-carthage-tunis"
         }
       ]
     },
@@ -2023,7 +2242,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2047,7 +2266,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2071,7 +2290,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2095,7 +2314,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2119,7 +2338,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2143,7 +2362,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2167,7 +2386,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2191,7 +2410,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2215,7 +2434,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2239,7 +2458,7 @@
       "sourceKind": "calendar",
       "schedule": null,
       "note": null,
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
@@ -2263,7 +2482,7 @@
       "sourceKind": "organizer",
       "schedule": null,
       "note": "Multi-stop travel retreat including Tunis and southern Tunisia. Confirm the itinerary with the organizer.",
-      "checkedAt": "2027-01-01T04:33:33.092468+01:00",
+      "checkedAt": "2027-01-02T04:07:30.107497+01:00",
       "personallyTested": false,
       "sources": [
         {
